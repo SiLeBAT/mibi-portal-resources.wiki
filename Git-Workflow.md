@@ -1,0 +1,50 @@
+
+Please note that we follow the GitFlow branching model: http://nvie.com/posts/a-successful-git-branching-model/
+
+# Basic Git Workflow
+
+This workflow is default workflow, applicable when one developer with Repository access works on a ticket detailing a user story. (Please note, that this workflow is likely to change once we have our Code review & CI server set-up)
+
+1. Make sure all your local branches are up-to-date:
+
+`$ git pull`
+
+2. Create a new feature branch off the develop branch, using the following branch name structure: feature/[ticketnumber] e.g.
+
+`$ git checkout -b feature/123 develop`
+
+
+3. Code & commit away happily on your local feature branch. When you're convinced that your feature is working, all the conditions of satisfaction and the definition of done are met, then...
+
+4. Squash all your commits on your feature branch (e.g. using interactive rebase or soft reset). Please make sure that your commit messages are appropriate and well formatted (here are some good guidelines: https://chris.beams.io/posts/git-commit/).  Most important is the inclusion of the ticket number in the Git commit message body under the "Resolves" key.    For example for the ticket number #0, the Git commit message would look something like this:
+````
+Initial commit
+
+This is the initial commit
+
+Resolves: #0
+````
+5. Checkout develop & make sure it's up-to-date
+````
+$ git checkout develop
+$ git pull
+````
+6. Merge the feature onto develop (with the no-ff flag set)
+
+`$ git merge --no-ff feature/123`
+
+7. Test the feature on the developer machine & if working do a code review with one of your fellow developers
+
+8. Push your accepted changes to the develop branch
+
+`$ git push origin develop`
+
+9. Delete your local branch
+
+`$ git branch -d feature/123`
+
+### TODO
+1. External developer workflow
+2. Workflow for multiple developers on same feature branch 
+
+
