@@ -1,6 +1,5 @@
 ## First-View-(MPV_A)
-[1](##First-View-(MPV_A))
-(#mpva)
+
 This is what the user sees when the Mibi-Portal link is opened in a browser.
 
 ![MPV_A](https://github.com/SiLeBAT/epi-lab-resources/blob/master/Mibi-Portal_A.png)
@@ -17,9 +16,7 @@ Entries can be corrected online and the validation routine will start anew - eit
 ## View after upload of a file (without login) (MPV_B)
 ![MPV_B](https://github.com/SiLeBAT/epi-lab-resources/blob/master/Mibi-Portal_B.png)<br>
 * MPV_B_01: Small notice, highlighted; appears, if the user is NOT logged in and uploads a Probeneinsendebogen. If the user clicks the button 'Login', the portal should display the validation result again after the login procedure. The user must be able to save this validation result and to send data directly to BfR (without having to upload the same Probeneinsendebogen again).<br>
-[1](first-view-(mpv_a))<br>
-[MPV_A](MiBi-Portal-Mockup/mpva)<br>
-[2](MiBi-Portal-Mockup##First-View-(MPV_A))<br>
+
 ***
 
 ## View after login showing all options for registered users (MPV_C)
