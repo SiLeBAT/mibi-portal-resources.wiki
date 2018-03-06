@@ -11,11 +11,15 @@ The user only sees a login button and a huge central button.<br>
 [#16](https://github.com/SiLeBAT/epi-lab-client/issues/16)<br>
 Entries can be corrected online and the validation routine will start anew - either 
 
+***
 
+## View after upload of a file (without login) (MPV_B)
 ![MPV_B](https://github.com/SiLeBAT/epi-lab-resources/blob/master/Mibi-Portal_B.png)<br>
 * MPV_B_01: Small notice, highlighted; appears, if the user is NOT logged in and uploads a Probeneinsendebogen. If the user clicks the button 'Login', the portal should display the validation result again after the login procedure. The user must be able to save this validation result and to send data directly to BfR (without having to upload the same Probeneinsendebogen again).<br>
 
+***
 
+## View after login showing all options for registered users (MPV_C)
 ![MPV_C](https://github.com/SiLeBAT/epi-lab-resources/blob/master/Mibi-Portal_C5.png)<br>
 * MPV_C_01: Mibi-Portal; no function, just for the user to know what this Website is called;<br>
 * MPV_C_02: Upload a Probeneinsendebogen; click on button opens a file browser in which only XLS and XLSX can be selected; see 
