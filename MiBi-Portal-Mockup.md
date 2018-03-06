@@ -16,7 +16,7 @@ Entries can be corrected online and the validation routine will start anew - eit
 * MPV_B_01: Small notice, highlighted; appears, if the user is NOT logged in and uploads a Probeneinsendebogen. If the user clicks the button 'Login', the portal should display the validation result again after the login procedure. The user must be able to save this validation result and to send data directly to BfR (without having to upload the same Probeneinsendebogen again).<br>
 
 
-![MPV_C](https://github.com/SiLeBAT/epi-lab-resources/blob/master/Mibi-Portal_C2.png)<br>
+![MPV_C](https://github.com/SiLeBAT/epi-lab-resources/blob/master/Mibi-Portal_C4.png)<br>
 * MPV_C_01: Mibi-Portal; no function, just for the user to know what this Website is called;<br>
 * MPV_C_02: The last button that has been aktivated is shown with a fat white border (in contrast to all the other buttons with a slim white border).<br>
 * MPV_C_03: Upload a Probeneinsendebogen; click on button opens a file browser in which only XLS and XLSX can be selected; see 
