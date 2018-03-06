@@ -1,6 +1,7 @@
-[First View](https://github.com/SiLeBAT/epi-lab-resources/wiki/MiBi-Portal-Mockup#first-view-mpv_a)
-[View after upload of a file (without login) (MPV_B)](https://github.com/SiLeBAT/epi-lab-resources/wiki/MiBi-Portal-Mockup#view-after-upload-of-a-file-without-login-mpv_b)
-[View after login showing all options for registered users (MPV_C)](#view-after-login-showing-all-options-for-registered-users-mpv_c)
+## Contents
+[First View](https://github.com/SiLeBAT/epi-lab-resources/wiki/MiBi-Portal-Mockup#first-view-mpv_a)<br>
+[View after upload of a file (without login) (MPV_B)](https://github.com/SiLeBAT/epi-lab-resources/wiki/MiBi-Portal-Mockup#view-after-upload-of-a-file-without-login-mpv_b)<br>
+[View after login showing all options for registered users (MPV_C)](#view-after-login-showing-all-options-for-registered-users-mpv_c)<br>
 
 ## First View (MPV_A)
 
@@ -76,3 +77,4 @@ The gap between each element can vary and needs to adjusted so that the elements
 * MPV_C_21: Edit/enter data online and show autotext in dropdown list; clicking into a cell the user can enter text. In case of ADV codes and ADV text autotext is offered as soon as the user starts typing. In this example, the user entered "Erz" and immediately gets a dropdown list containing the first 10 hits with "Erz" from ADV catalogue no. 4. One of the entries can be selected, either by keyboard (arrow down / page down followed by enter) or with a left mouse click.<br>
 * MPV_C_22: Scroll bar for dropdown list; it might happen that there are many more than 10 entries and the scroll bar can be used for jumping to the desired entry faster than by turning the mouse wheel.<br>
 * MPV_C_23: Example of a filename from data which was entered online.<br>
+[Top](#contents)<br>
