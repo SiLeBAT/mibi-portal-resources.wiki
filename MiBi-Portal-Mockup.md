@@ -1,7 +1,7 @@
 ## Contents
 [First View](https://github.com/SiLeBAT/epi-lab-resources/wiki/MiBi-Portal-Mockup#first-view-mpv_a)<br>
-[View after upload of a file (without login) (MPV_B)](https://github.com/SiLeBAT/epi-lab-resources/wiki/MiBi-Portal-Mockup#view-after-upload-of-a-file-without-login-mpv_b)<br>
-[View after login showing all options for registered users (MPV_C)](#view-after-login-showing-all-options-for-registered-users-mpv_c)<br>
+[View after upload of a file (without login)](https://github.com/SiLeBAT/epi-lab-resources/wiki/MiBi-Portal-Mockup#view-after-upload-of-a-file-without-login-mpv_b)<br>
+[View after login showing all options for registered users](#view-after-login-showing-all-options-for-registered-users-mpv_c)<br>
 
 ## First View (MPV_A)
 
