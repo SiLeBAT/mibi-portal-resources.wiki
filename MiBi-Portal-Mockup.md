@@ -39,19 +39,24 @@ Entries can be corrected online and the validation routine will start anew - eit
 The user can set the preferred option in the user profile or select the option directly by clicking the narrow button on the right of "Daten senden"<br>
 * MPV_C_08: Print Probeneinsendebogen; opens print menu to print the Probeneinsendebogen (for each NRL one file)<br>
 * MPV_C_09: Save data; if the user wants to keep uploaded data but not yet send them to BfR, data can be stored online. Data rows which were not sent will be shown if button "Daten bearbeiten" is clicked (see MPV_C_06) and all data rows can be seen if button "Meine Daten" is clicked (see MPV_C_10).<br>
-* MPV_C_10: My data; shows all data rows the user has uploaded; in the user profile the user can set visualisation options:<br>
+* MPV_C_10: My data; shows all data rows the user has uploaded; the total number is shown in the button in the orange circle next to the harddisk symbol; in the user profile the user can set visualisation options:<br>
 1. Show all data<br>
 2. Show data from this year (this is relevant because every Zoonosen-Stichprobenplan is valid from 1.1. to 31.12.)<br>
 3. Show data from last month<br>
-4. Show last [Number] uploads (e.g. last 10 uploads; if there were nine uploads with two data rows and one upload containing 30 data rows, then 48 data rows will be shown)<br>
-5. Sho last [Number] data rows (e.g. 20 rows)<br>
+4. Show data uploaded/created between [date] and [date]<br>
+5. Show last [Number] uploads (e.g. last 10 uploads; if there were nine uploads with two data rows and one upload containing 30 data rows, then 48 data rows will be shown)<br>
+6. Sho last [Number] data rows (e.g. 20 rows)<br>
 * MPV_C_11: Report problem; in the dropdown box or in the user profile the user can choose (see also MPV_C_07):<br>
 1. Send email to BfR<br>
 2. Send email to BfR and attach screenshot from current view (similar to ALT+Print)<br>
 3. Send email to BfR and attach screenshot of highlighted data row; after clicking the button, the user is requested to click on a data row (e.g. click on row header)<br>
 * MPV_C_12: User profile; show user profile<br>
-* MPV_C_13: <br>
-* MPV_C_14: <br>
+* MPV_C_13: Logout; after logout it should not be possible to reach data again by pushing the browser button 'one page back'.<br>
+* MPV_C_14: Dataset name;<br>
+structure:<br>
+1. for uploaded XLSX: [database ID]" Hochgeladene Datei: "[file name including type]<br>
+2. for data typed in online: [database ID][" Online eingegebener Datensatz: "][Laboratory of user]"_"[date and time including seconds]<br>
+The idea is to either see only uploaded files (= good overview over uploads) or files with data rows (see each individual data row).
 * MPV_C_15: <br>
 * MPV_C_16: <br>
 * MPV_C_17: <br>
