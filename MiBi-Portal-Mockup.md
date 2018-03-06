@@ -1,5 +1,5 @@
-## First View (MPV_A) (#mpva)
-
+## First View (MPV_A)
+(#mpva)
 This is what the user sees when the Mibi-Portal link is opened in a browser.
 
 ![MPV_A](https://github.com/SiLeBAT/epi-lab-resources/blob/master/Mibi-Portal_A.png)
