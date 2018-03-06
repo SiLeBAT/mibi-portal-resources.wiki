@@ -19,6 +19,7 @@ Entries can be corrected online and the validation routine will start anew - eit
 
 [MPV_A](#first-view-(mpv_a))
 Take me to [contact](#contact)
+### <a id="contact"></a>Contact
 ***
 
 ## View after login showing all options for registered users (MPV_C)
