@@ -1,5 +1,5 @@
-[First View]()
-[View after upload of a file (without login) (MPV_B)]()
+[First View](https://github.com/SiLeBAT/epi-lab-resources/wiki/MiBi-Portal-Mockup#first-view-mpv_a)
+[View after upload of a file (without login) (MPV_B)](https://github.com/SiLeBAT/epi-lab-resources/wiki/MiBi-Portal-Mockup#view-after-upload-of-a-file-without-login-mpv_b)
 [View after login showing all options for registered users (MPV_C)](#view-after-login-showing-all-options-for-registered-users-mpv_c)
 
 ## First View (MPV_A)
