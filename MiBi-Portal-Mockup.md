@@ -64,12 +64,7 @@ All shown data files (whether the filter is used or not) can be sorted by clicki
 1. for uploaded XLSX: [database ID] [Date of upload] "Hochgeladene Datei:" [file name including type]<br>
 2. for data typed in online: [database ID] [Date of upload] ["Online eingegebener Datensatz:"][Laboratory of user]"_"[date and time including seconds]<br>
 The gap between each element can vary and needs to adjusted so that the elements are always below the according filters (see MPV_C_14).<br>
-* MPV_C_15: <br>
-* MPV_C_16: <br>
-* MPV_C_17: <br>
-* MPV_C_18: <br>
-* MPV_C_19: <br>
-* MPV_C_20: <br>
-* MPV_C_21: <br>
-* MPV_C_22: <br>
-* MPV_C_23: <br>
+* MPV_C_20: Show/hide data rows button; with this blue triangle button it is possible to adjust the view a little further to the user's needs. If the option "Nur Dateien anzeigen" (MPV_C_16) is activated, the user could show data rows for a specific file while all the other data rows remain hidden. And the other way around: If "Alle Daten anzeigen" is selected the user can hide data rows of a specific file by clicking the blue triangle. It is possible to show/hide data rows of several file views manually.<br>
+* MPV_C_21: Edit/enter data online and show autotext in dropdown list; clicking into a cell the user can enter text. In case of ADV codes and ADV text autotext is offered as soon as the user starts typing. In this example, the user entered "Erz" and immediately gets a dropdown list containing the first 10 hits with "Erz" from ADV catalogue no. 4. One of the entries can be selected, either by keyboard (arrow down / page down followed by enter) or with a left mouse click.<br>
+* MPV_C_22: Scroll bar for dropdown list; it might happen that there are many more than 10 entries and the scroll bar can be used for jumping to the desired entry faster than by turning the mouse wheel.<br>
+* MPV_C_23: Example of a filename from data which was entered online.<br>
