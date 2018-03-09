@@ -59,7 +59,7 @@ Installation dir:
   `$ npm run build:staging`
 
 
-* in epi-lab-server copy public archive to lib/
+* in epi-lab-server copy public archive to lib/server/
 
 
 * in epi-lab-server /lib/server
