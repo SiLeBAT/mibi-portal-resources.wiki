@@ -62,14 +62,14 @@ Installation dir:
 * in epi-lab-server copy public archive to lib/
 
 
-* in epi-lab-server/lib
+* in epi-lab-server /lib/server
 
   `tar -xzvf public_xx_xx_xxxx.tar.gz`
 
 
 * in epi-lab-server
 
-  `$ forever start lib/server.js`
+  `$ forever start lib/main.js`
 
 
 * follow log file
