@@ -69,7 +69,7 @@ Installation dir:
 
 * in epi-lab-server
 
-  `$ forever start lib/main.js`
+  `$ NODE_ENV=testing forever start lib/main.js`
 
 
 * follow log file
