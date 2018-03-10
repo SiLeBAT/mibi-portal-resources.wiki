@@ -16,8 +16,7 @@ The user only sees a login button and a huge central button.<br>
 [#16](https://github.com/SiLeBAT/epi-lab-client/issues/16). Data can also be edited (see
 [#17](https://github.com/SiLeBAT/epi-lab-client/issues/18), 
 [#18](https://github.com/SiLeBAT/epi-lab-client/issues/17),
-[#19](https://github.com/SiLeBAT/epi-lab-client/issues/19), 
-[#20](https://github.com/SiLeBAT/epi-lab-client/issues/20).<br>
+[#19](https://github.com/SiLeBAT/epi-lab-client/issues/19).<br>
 Entries can be corrected online and the validation routine will start anew - either 
 
 
@@ -49,8 +48,11 @@ Entries can be corrected online and the validation routine will start anew - eit
 1. Send data to BfR by email<br>
 2. Send data to BfR by email and open file browser to save data as Probeneinsendebogen (for each NRL one file)<br>
 3. Send data to BfR by email and open print menu to print the Probeneinsendebogen (for each NRL one file)<br>
-3. Send data to BfR by email, open file browser to save data as Probeneinsendebogen and, finally, open print menu<br>
-The user can set the preferred option in the user profile or select the option directly by clicking the narrow button with the arrow, situated on the right of "Daten senden"<br>
+4. Send data to BfR by email, open file browser to save data as Probeneinsendebogen and, finally, open print menu<br>
+The user can set the preferred option in the user profile or select the option directly by clicking the narrow button with the arrow, situated on the right of "Daten senden"; see
+[#20](https://github.com/SiLeBAT/epi-lab-client/issues/20),
+[#21](https://github.com/SiLeBAT/epi-lab-client/issues/21),
+[#22](https://github.com/SiLeBAT/epi-lab-client/issues/22).<br>
 * MPV_C_07: Print Probeneinsendebogen; opens print menu to print the Probeneinsendebogen (for each NRL one file). Data rows from all open 'files' will be sorted by NRL and printed (here: 2 files = MPV_C_19 and MPV_C_23).<br>
 * MPV_C_08: Save data; if the user wants to keep uploaded data but not yet send them to BfR, data can be stored online. Data rows which were not sent will be shown if button "Daten bearbeiten" is clicked (see MPV_C_05) and all data rows can be seen if button "Meine Daten" is clicked (see MPV_C_10).<br>
 * MPV_C_09: The last button which has been aktivated has a white background and a blue font (in contrast to all the other buttons in the first row with a blue background and a white font).<br>
@@ -60,7 +62,10 @@ The user can set the preferred option in the user profile or select the option d
 3. Show data from last month<br>
 4. Show data uploaded/created between [date] and [date]<br>
 5. Show last [Number] uploads (e.g. last 10 uploads; if there were nine uploads with two data rows and one upload containing 30 data rows, then 48 data rows will be shown)<br>
-6. Show last [Number] data rows (e.g. 20 rows)<br>
+6. Show last [Number] data rows (e.g. 20 rows);<br>
+see [#29](https://github.com/SiLeBAT/epi-lab-client/issues/29),
+[#34](https://github.com/SiLeBAT/epi-lab-client/issues/34),
+[#36](https://github.com/SiLeBAT/epi-lab-client/issues/36).<br>
 * MPV_C_11: Report problem; in the dropdown box or in the user profile the user can choose (see also MPV_C_06):<br>
 1. Send email to BfR<br>
 2. Send email to BfR and attach screenshot from current view (similar to ALT+Print)<br>
