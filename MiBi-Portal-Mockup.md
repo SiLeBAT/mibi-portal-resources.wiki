@@ -13,7 +13,11 @@ The user only sees a login button and a huge central button.<br>
 * MPV_A_01: Login button<br>
 * MPV_A_02: Upload button. This button can be clicked, after which a file browser opens and only a Probeneinsendebogen can be selected (meaning XLS or XLSX with first sheet name "Einsendeformular"). Another option is to drag and drop a Probeneinsendebogen onto this button. Both options trigger the validation routine; see 
 [#14](https://github.com/SiLeBAT/epi-lab-client/issues/14), 
-[#16](https://github.com/SiLeBAT/epi-lab-client/issues/16)<br>
+[#16](https://github.com/SiLeBAT/epi-lab-client/issues/16). Data can also be edited (see
+[#17](https://github.com/SiLeBAT/epi-lab-client/issues/18), 
+[#18](https://github.com/SiLeBAT/epi-lab-client/issues/17),
+[#19](https://github.com/SiLeBAT/epi-lab-client/issues/19), 
+[#20](https://github.com/SiLeBAT/epi-lab-client/issues/20).<br>
 Entries can be corrected online and the validation routine will start anew - either 
 
 
