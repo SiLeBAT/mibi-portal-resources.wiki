@@ -1,0 +1,1 @@
+## The Mibi-Portal data model - version 0.1
