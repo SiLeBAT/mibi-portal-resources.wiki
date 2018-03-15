@@ -6,7 +6,7 @@ state: 26th Feb 2018
 
   `$ yarn`
 
-  `$ npm run build:staging`
+  `$ npm run build:qa`
 
   `tar -czvf public_xx_xx_xxxx.tar.gz public`
 
@@ -15,7 +15,7 @@ state: 26th Feb 2018
 
   `$ yarn`
 
-  `$ npm run build:staging`
+  `$ npm run build:qa`
 
   `$ tar --exclude='epi-lab-server/node_modules' -czvf epi-lab-server_xx_xx_xxxx.tar.gz epi-lab-server`
 
