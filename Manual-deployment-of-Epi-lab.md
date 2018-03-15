@@ -78,6 +78,8 @@ Installation dir:
 
   `$ tail -f <path_to_logfile>`
 
+* Announce new deploy on the usual channels e.g. email, slack, etc
+
 
 
 
