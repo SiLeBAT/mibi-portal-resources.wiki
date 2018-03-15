@@ -56,7 +56,7 @@ Installation dir:
 
   `$ yarn`
 
-  `$ npm run build:staging`
+  `$ npm run build:qa`
 
 
 * in epi-lab-server copy public archive to lib/server/
@@ -69,7 +69,7 @@ Installation dir:
 
 * in epi-lab-server
 
-  `$ NODE_ENV=testing forever start lib/main.js`
+  `$ NODE_ENV=qa forever start lib/main.js`
 
 
 * follow log file
