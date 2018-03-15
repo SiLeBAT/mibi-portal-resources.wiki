@@ -2,7 +2,7 @@ state: 26th Feb 2018
 
 ### create archives, local:
 
-* epi-lab-client (develop)
+* mibi-portal-client (develop)
 
   `$ yarn`
 
@@ -11,13 +11,13 @@ state: 26th Feb 2018
   `tar -czvf public_xx_xx_xxxx.tar.gz public`
 
 
-* epi-lab-server (develop)
+* mibi-portal-server (develop)
 
   `$ yarn`
 
   `$ npm run build:qa`
 
-  `$ tar --exclude='epi-lab-server/node_modules' -czvf epi-lab-server_xx_xx_xxxx.tar.gz epi-lab-server`
+  `$ tar --exclude='mibi-portal-server/node_modules' -czvf mibi-portal-server_xx_xx_xxxx.tar.gz mibi-portal-server`
 
 
 * if it concerns: move archives to win
@@ -28,7 +28,7 @@ state: 26th Feb 2018
 
 * from <intermediate server> copy both archives to the web server machine:
 
-  `$ scp epi-lab-server_xx_xx_xxxx.tar.gz public_xx_xx_xxxx.tar.gz xxx@<web_server>:/...`
+  `$ scp mibi-portal-server_xx_xx_xxxx.tar.gz public_xx_xx_xxxx.tar.gz xxx@<web_server>:/...`
 
 
 ### on the web server machine
@@ -45,29 +45,29 @@ Installation dir:
   `$ sudo npm install -g forever`
 
 
-* backup old epi-lab-server to save conf.json:
+* backup old mibi-portal-server to save conf.json:
 
-  `$ mv epi-lab-server epi-lab-server.bck`
+  `$ mv mibi-portal-server mibi-portal-server.bck`
 
 
 * unpack archives:
 
-  `$ tar -xzvf epi-lab-server_xx_xx_xxxx.tar.gz`
+  `$ tar -xzvf mibi-portal-server_xx_xx_xxxx.tar.gz`
 
   `$ yarn`
 
   `$ npm run build:qa`
 
 
-* in epi-lab-server copy public archive to lib/server/
+* in mibi-portal-server copy public archive to lib/server/
 
 
-* in epi-lab-server /lib/server
+* in mibi-portal-server /lib/server
 
   `tar -xzvf public_xx_xx_xxxx.tar.gz`
 
 
-* in epi-lab-server
+* in mibi-portal-server
 
   `$ NODE_ENV=qa forever start lib/main.js`
 
