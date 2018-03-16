@@ -1,1 +1,1 @@
-Welcome to the epi-lab-resources wiki!
+Welcome to the mibi-portal-resources wiki!
