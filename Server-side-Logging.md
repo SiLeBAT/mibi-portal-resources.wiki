@@ -15,9 +15,3 @@ Software tracing should ideally be solved using Aspect-oriented programming or d
 
 For the most part, logging should adhere to the principles outlined in this article:
 https://www.javacodegeeks.com/2011/01/10-tips-proper-application-logging.html
-
-
-
-_TODO_
-- enumerate & detail log levels
-- general tips for logging
