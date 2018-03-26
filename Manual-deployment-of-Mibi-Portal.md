@@ -60,13 +60,13 @@ Installation dir:
   `$ npm run build:qa`
 
 
-* in mibi-portal-server copy public archive to lib/server/
+* in mibi-portal-server copy public archive to lib/ui/server/
 
 
 * in mibi-portal-server copy config json files from the backup folder to config and possibly adjust them
 
 
-* in mibi-portal-server /lib/server
+* in mibi-portal-server /lib/ui/server
 
   `tar -xzvf public_xx_xx_xxxx.tar.gz`
 
