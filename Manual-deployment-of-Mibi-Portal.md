@@ -18,7 +18,7 @@ state: 26th Feb 2018
   `$ npm run build:qa`
 
   
-  `$ tar --exclude='mibi-portal-server/node_modules' --exclude='mibi-portal-server/config/*' -czvf mibi-portal-server_xx_xx_xxxx.tar.gz mibi-portal-server`
+  `$ tar --exclude='mibi-portal-server/node_modules' -czvf mibi-portal-server_xx_xx_xxxx.tar.gz mibi-portal-server`
 
 
 * if it concerns: move archives to win
