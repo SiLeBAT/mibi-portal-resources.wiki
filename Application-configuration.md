@@ -5,7 +5,7 @@ Please see the documentation regarding naming and loading of configuration files
 |----|----|----|
 |appName||Application name|
 |server.port|MIBI_NODE_PORT|port number the server will run on|
-|server.jwtSecret|MIBI_JWT_SECRET||
+|server.jwtSecret|MIBI_JWT_SECRET| Our little JWT secret...psssst...|
 |server.apiUrl|MIBI_API_URL|Protocol, host & port for back-end services |
 |server.logLevel|MIBI_LOG_LEVEL|the log level the server should be logging under|
 |dataStore.connectionString|MIBI_DB_CONNECTION| the databsse connection string|
