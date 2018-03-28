@@ -15,3 +15,13 @@ Software tracing should ideally be solved using Aspect-oriented programming or d
 
 For the most part, logging should adhere to the principles outlined in this article:
 https://www.javacodegeeks.com/2011/01/10-tips-proper-application-logging.html
+
+### Log Levels
+|Level|Priority|Colour|Use case|
+|-----|--------|------|--------|
+|0|error|red||
+|1|warn|yellow||
+|2|info|green||
+|3|verbose|cyan||
+|4|debug|blue||
+|5|trace|magenta||
