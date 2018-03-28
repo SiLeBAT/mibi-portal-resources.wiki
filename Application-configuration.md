@@ -1,7 +1,7 @@
 This is the library used to handle configuration [node-config](https://github.com/lorenwest/node-config).
 Please see the documentation regarding naming and loading of configuration files.
 
-|key|environment variable|description|
+|key|environment variable (used for overriding config value in file)|description|
 |----|----|----|
 |appName|||
 |server.port|MIBI_NODE_PORT|port number the server will run on|
