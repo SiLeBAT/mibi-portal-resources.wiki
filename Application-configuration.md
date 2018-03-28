@@ -1,3 +1,6 @@
+This is the library used to handle configuration [node-config](https://github.com/lorenwest/node-config).
+Please see the documentation regarding naming and loading of configuration files.
+
 |key|environment variable|description|
 |----|----|----|
 |appName|||
