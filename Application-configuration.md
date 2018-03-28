@@ -6,15 +6,15 @@ Please see the documentation regarding naming and loading of configuration files
 |appName|||
 |server.port|MIBI_NODE_PORT|port number the server will run on|
 |server.jwtSecret|MIBI_JWT_SECRET||
-|server.apiUrl|MIBI_API_URL||
+|server.apiUrl|MIBI_API_URL|Protocol, host & port for back-end services |
 |server.logLevel|MIBI_LOG_LEVEL|the log level the server should be logging under|
 |dataStore.connectionString|MIBI_DB_CONNECTION| the databsse connection string|
 |dataStore.dataDir|MIBI_DATA_DIR|the data directory containing the ADV data files|
 |mail.fromAddress|||
 |mail.replyToAddress|||
-|knime.user|||
-|knime.pass|||
+|knime.user||knime user|
+|knime.pass||knime user password|
 |knime.urlJobId|||
 |knime.urlResult|||
-|supportContact|MIBI_SUPPORT_CONTACT||
-|jobRecipient|MIBI_JOB_RECIPIENT||
+|supportContact|MIBI_SUPPORT_CONTACT|email of customer support|
+|jobRecipient|MIBI_JOB_RECIPIENT| Recipient of the submitted datasets|
