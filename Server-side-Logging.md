@@ -17,11 +17,13 @@ For the most part, logging should adhere to the principles outlined in this arti
 https://www.javacodegeeks.com/2011/01/10-tips-proper-application-logging.html
 
 ### Log Levels
-|Level|Priority|Colour|Use case|
+The usage description of the log levels were taken from the above article and if necessary, information was added.
+
+|Level|Priority|Colour|Usage|
 |-----|--------|------|--------|
-|0|error|red||
-|1|warn|yellow||
-|2|info|green||
-|3|verbose|cyan||
-|4|debug|blue||
-|5|trace|magenta||
+|0|error|red|'something terribly wrong had happened, that must be investigated immediately. No system can tolerate items logged on this level. Example: NPE, database unavailable, mission critical use case cannot be continued.'|
+|1|warn|yellow|'the process might be continued, but take extra caution ... The application can tolerate warning messages, but they should always be justified and examined.' An example would be failure of a non-mission critical use case.|
+|2|info|green|'Important business process has finished. In ideal world, administrator or advanced user should be able to understand INFO messages and quickly find out what the application is doing ... Other definition of INFO message: each action that changes the state of the application significantly (database update, external system request).'|
+|3|verbose|cyan|Same as above, just more. Examples here include the logging of communication between component boundaries.|
+|4|debug|blue|'Developer stuff.'|
+|5|trace|magenta|'Very detailed information, intended only for development.' Sometimes it's good to know where you are in the code.|
