@@ -3,7 +3,7 @@ Please see the documentation regarding naming and loading of configuration files
 
 |key|environment variable (used for overriding config value in file)|description|
 |----|----|----|
-|appName|||
+|appName||Application name|
 |server.port|MIBI_NODE_PORT|port number the server will run on|
 |server.jwtSecret|MIBI_JWT_SECRET||
 |server.apiUrl|MIBI_API_URL|Protocol, host & port for back-end services |
