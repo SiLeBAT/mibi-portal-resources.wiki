@@ -57,23 +57,25 @@ Installation dir:
 
   `$ tar -xzvf mibi-portal-server_xx_xx_xxxx.tar.gz`
 
+  `$ cd mibi-portal-server`
+
   `$ yarn`
 
   `$ npm run build:qa`
 
 
-* in mibi-portal-server copy public archive to lib/ui/server/
+* in folder mibi-portal-server copy public archive to lib/ui/server/
 
 
-* in mibi-portal-server copy config json files from the backup folder to config and possibly adjust them
+* in folder mibi-portal-server copy config json files from the backup folder to config and possibly adjust them
 
 
-* in mibi-portal-server /lib/ui/server
+* in folder mibi-portal-server/lib/ui/server
 
   `tar -xzvf public_xx_xx_xxxx.tar.gz`
 
 
-* in mibi-portal-server
+* in folder mibi-portal-server
 
   `$ NODE_ENV=qa forever start lib/main.js`
 
