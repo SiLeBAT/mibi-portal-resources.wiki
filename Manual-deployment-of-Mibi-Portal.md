@@ -45,6 +45,8 @@ Installation dir:
 
   `$ sudo npm install -g forever`
 
+  Install and start MongoDB
+
 
 * backup old mibi-portal-server to save conf.json:
 
