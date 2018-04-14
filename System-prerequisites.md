@@ -5,4 +5,4 @@
 * yarn (1.3.2)
 
 ### argon2
-For the library 'argon2' it is necessary to pre-install 'build-essentials' on a linux machine in order to be able to compile the C code of argon2
+For the library 'argon2' it is necessary to pre-install 'build-essentials' on a linux machine in order to be able to compile the C code of argon2. Eventually - if argon2 still does not compile nicely - 'npm rebuild' or 'npm install' may help
