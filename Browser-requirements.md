@@ -1,5 +1,6 @@
 The browsers listed below are tested for working with the portal:
 
+<br/>
 
 **Mozilla Firefox**: Mozilla Firefox ESR 52 and above
 
@@ -15,3 +16,6 @@ The browsers listed below are tested for working with the portal:
 
 **Apple Safari**: no
 
+<br/><br/>
+
+**Minimal resolution: 1024x768**
