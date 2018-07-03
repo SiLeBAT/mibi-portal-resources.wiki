@@ -18,3 +18,5 @@ Please see the documentation regarding naming and loading of configuration files
 |knime.urlResult|||
 |supportContact|MIBI_SUPPORT_CONTACT|email of customer support|
 |jobRecipient|MIBI_JOB_RECIPIENT| Recipient of the submitted datasets|
+|login.threshold||number of failed logins before login delay occurs|
+|login.secondsDelay||duration of login delay in seconds|
