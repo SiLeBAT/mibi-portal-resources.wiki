@@ -1,4 +1,5 @@
 ### Angular
+* Angular (6.0.3)
 * Angular CLI (tested with 6.1.0)
 * npm (6.1.0)
 * node (8.11.3)
