@@ -1,7 +1,7 @@
 ### Angular
-* Angular CLI (tested with 1.6.4)
-* npm (5.6.0)
-* node (8.11.1)
+* Angular CLI (tested with 6.1.0)
+* npm (6.1.0)
+* node (8.11.3)
 * yarn (1.3.2)
 
 ### argon2 on Linux
