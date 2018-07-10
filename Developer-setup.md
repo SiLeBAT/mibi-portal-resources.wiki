@@ -1,4 +1,7 @@
-Recommended developer environment: Visual Studio Code
+#### Recommended developer environment:  
+Visual Studio Code
+
+#### Initial setup:
 
 * System prerequisites see https://github.com/SiLeBAT/mibi-portal-resources/wiki/System-prerequisites
 * clone the develop branch of the client  
@@ -8,7 +11,7 @@ Recommended developer environment: Visual Studio Code
   `$ git clone -b develop https://github.com/SiLeBAT/mibi-portal-server.git`
 
 
-mibi-portal-server:
+#### mibi-portal-server:
 * run `yarn`
 * copy config/generic.config.json to mydev.json and edit the values
 * mkdir data  
@@ -17,7 +20,7 @@ mibi-portal-server:
 * run mibi-portal server:  
   `$ NODE_ENV=mydev npm run serve`
 
-mibi-portal-client:
+#### mibi-portal-client:
 * run `yarn`
 * run 1. client process  
   `$ npm start`
@@ -26,5 +29,8 @@ mibi-portal-client:
 
 run in browser (e.g. chrome)  
 `localhost:4200`
+
+
+Happy coding!
 
 
