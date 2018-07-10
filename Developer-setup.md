@@ -1,0 +1,28 @@
+* System prerequisites see https://github.com/SiLeBAT/mibi-portal-resources/wiki/System-prerequisites
+* clone the develop branch of the client  
+  `$ git clone -b develop https://github.com/SiLeBAT/mibi-portal-client.git`
+  
+* clone the develop branch of the server  
+  `$ git clone -b develop https://github.com/SiLeBAT/mibi-portal-server.git`
+
+
+mibi-portal-server:
+* run `yarn`
+* copy config/generic.config.json to mydev.json and edit the values
+* mkdir data
+  copy catalog files to the data dir
+* start MongoDB server 
+* run mibi-portal server: 
+  `$ NODE_ENV=mydev npm run serve`
+
+mibi-portal-client:
+* run `yarn`
+* run 1. client process  
+  `$ npm start`
+* run 2. client process  
+  `$ ng build --watch`
+
+run in browser (e.g. chrome)  
+`localhost:4200`
+
+
