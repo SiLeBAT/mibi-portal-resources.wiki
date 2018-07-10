@@ -1,3 +1,5 @@
+Recommended developer environment: Visual Studio Code
+
 * System prerequisites see https://github.com/SiLeBAT/mibi-portal-resources/wiki/System-prerequisites
 * clone the develop branch of the client  
   `$ git clone -b develop https://github.com/SiLeBAT/mibi-portal-client.git`
