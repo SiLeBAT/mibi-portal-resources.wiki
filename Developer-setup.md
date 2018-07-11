@@ -22,13 +22,13 @@ Visual Studio Code
 
 #### mibi-portal-client:
 * run `yarn`
-* run 1. client process  
+* run 1st client process  
   `$ npm start`
-* run 2. client process  
+* run 2nd client process  
   `$ ng build --watch`
 
 run in browser (e.g. chrome)  
-`localhost:4200`
+`http://localhost:4200`
 
 
 Happy coding!
