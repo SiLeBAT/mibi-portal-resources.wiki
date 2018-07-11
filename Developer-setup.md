@@ -12,11 +12,8 @@ Visual Studio Code
 
 
 #### mibi-portal-server:
-* run `yarn`
-* copy config/generic.config.json to config/mydev.json and edit the values
-* `mkdir data`  
-  copy catalog files to the data dir
 * start MongoDB server 
+* run `yarn`
 * run mibi-portal server:  
   `$ NODE_ENV=mydev npm run serve`
 
