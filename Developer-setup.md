@@ -21,6 +21,7 @@ Visual Studio Code
 #### mibi-portal-client:
 * cd [mibi-portal-client-path]
 * run `yarn`
+* run `npm install`
 * run 1st client process  
   `$ npm start`
 * run 2nd client process  
