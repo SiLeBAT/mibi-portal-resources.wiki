@@ -4,15 +4,15 @@ The browsers listed below are tested for working with the portal:
 
 **Mozilla Firefox**: ESR 52 and above
 
-**Google Chrome**: v64 and above
+**Google Chrome**: Version 64 and above
 
-**Microsoft Edge**: v41 and above
+**Microsoft Edge**: Version 41 and above
 
-**Apple Safari**: v11 and above
+**Apple Safari**: Version 11 and above
+
+**Opera**: Version 54 and above
 
 
-
-**Opera**: no
 
 **Microsoft Internet Explorer**: no
 
