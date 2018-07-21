@@ -12,7 +12,7 @@ The browsers listed below are tested for working with the portal:
 
 **Opera**: Version 54 and above
 
-
+<br/>
 
 **Microsoft Internet Explorer**: no
 
