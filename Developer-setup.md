@@ -14,13 +14,13 @@ Visual Studio Code
 #### mibi-portal-server:
 * start MongoDB server 
 * cd \<mibi-portal-server-path\>
-* run `yarn`
+* run `npm install`
 * run mibi-portal server:  
   `$ NODE_ENV=mydev npm run serve`
 
 #### mibi-portal-client:
 * cd \<mibi-portal-client-path\>
-* run `yarn`
+* run `npm install`
 * run 1st client process  
   `$ npm start`
 * run 2nd client process  
