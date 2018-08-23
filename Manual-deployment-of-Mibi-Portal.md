@@ -4,7 +4,7 @@ state: 26th Feb 2018
 
 * mibi-portal-client (develop)
 
-  `$ yarn`
+  `$ npm install`
 
   `$ npm run build:qa`
 
@@ -13,7 +13,7 @@ state: 26th Feb 2018
 
 * mibi-portal-server (develop)
 
-  `$ yarn`
+  `$ npm install`
 
   `$ npm run build:qa`
 
