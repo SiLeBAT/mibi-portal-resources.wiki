@@ -59,7 +59,7 @@ Installation dir:
 
   `$ cd mibi-portal-server`
 
-  `$ yarn`
+  `$ npm install`
 
   `$ npm run build:qa`
 
