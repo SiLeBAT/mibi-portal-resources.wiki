@@ -16,7 +16,7 @@ Visual Studio Code
 * cd \<mibi-portal-server-path\>
 * run `npm install`
 * run mibi-portal server:  
-  `$ NODE_ENV=mydev npm run serve`
+  `$ npm run serve`
 
 #### mibi-portal-client:
 * cd \<mibi-portal-client-path\>
