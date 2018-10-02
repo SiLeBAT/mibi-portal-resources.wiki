@@ -21,10 +21,8 @@ Visual Studio Code
 #### mibi-portal-client:
 * cd \<mibi-portal-client-path\>
 * run `npm install`
-* run 1st client process  
-  `$ npm start`
-* run 2nd client process  
-  `$ ng build --watch`
+* run client process  
+  `$ npm run serve`
 
 run in browser (e.g. chrome)  
 `http://localhost:4200`
