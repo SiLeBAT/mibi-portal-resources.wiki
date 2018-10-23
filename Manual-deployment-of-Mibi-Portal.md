@@ -77,8 +77,9 @@ Installation dir:
 
 * in folder mibi-portal-server
 
-  `$ NODE_ENV=qa forever start lib/main.js`
+  `$ NODE_ENV={$environment} forever -l path/to/logfile start lib/main.js`
 
+where {$environment} is one of QA or PRODUCTION & path/to/logfile us the path to the logfile
 
 * follow log file
 
