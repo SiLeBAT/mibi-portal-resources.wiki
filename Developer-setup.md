@@ -10,7 +10,8 @@ Visual Studio Code
 * clone the develop branch of the server  
   `$ git clone -b develop https://github.com/SiLeBAT/mibi-portal-server.git`
 
-
+#### mongoDB setup:
+See 
 #### mibi-portal-server:
 * start MongoDB server 
 * cd \<mibi-portal-server-path\>
