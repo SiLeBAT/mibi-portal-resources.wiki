@@ -11,7 +11,7 @@
 `````
 6. Run `npm audit fix`
 7. Update master-data, where appropriate & tag
-8. Create DB migration scripts if necessary
+8. Create DB migration scripts if necessary (see [Database Schema changes](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model))
 9. Deploy release branch on QA server & run DB migration scripts on QA server
 10. Do regression tests & fix bugs
 11. DO NOT add new features to this branch
