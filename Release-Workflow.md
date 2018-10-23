@@ -10,22 +10,26 @@
   >git commit -a -m "Bumped version number to ${version_number}"
 `````
 6. Run `npm audit fix`
-7. Do regression tests & fix bugs
-8. DO NOT add new features to this branch
-9. Update the FAQ
-10. When the state of the release branch is ready to become a real release (bugs fixed & testing gave the OK), merge into master:
+7. Update master-data, where appropriate & tag
+8. Create DB migration scripts if necessary
+9. Deploy release branch on QA server & run DB migration scripts on QA server
+10. Do regression tests & fix bugs
+11. DO NOT add new features to this branch
+12. Update the FAQ
+13. When the state of the release branch is ready to become a real release (bugs fixed & testing gave the OK), merge into master:
 ````
   >git checkout master
   >git merge --no-ff release-${version_number}
   >git tag -a ${version_number}
 ````
-11. Build & deploy master branch: This is handled by the appropriate Jenkins Job.
-12. Merge release branch back into develop:
+14. Build & deploy master branch on Prod server: This is handled by the appropriate Jenkins Job.
+15. Run DB migration scripts on PROD server
+16. Merge release branch back into develop:
 ````
   >git checkout develop
   >git merge --no-ff release-${version_number}
 ````
-13. Delete the release branch:
+17. Delete the release branch:
 ````
   >git branch -d release-${version_number}
 ````
