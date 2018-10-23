@@ -22,7 +22,7 @@
   >git merge --no-ff release-${version_number}
   >git tag -a ${version_number}
 ````
-14. Build & deploy master branch on Prod server: This is handled by the appropriate Jenkins Job.
+14. Build & deploy master branch on PROD server: This is handled by the appropriate Jenkins Job.
 15. Run DB migration scripts on PROD server
 16. Merge release branch back into develop:
 ````
