@@ -17,7 +17,7 @@
     >git push --tags
 `````
 8. Create DB migration scripts if necessary (see [Database Schema changes](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model))
-9. Deploy release branch on QA server & run DB migration scripts on QA server
+9. Deploy release branch on QA server & run DB migration scripts on QA server. The NOLAR server will host develop during the release period.
 10. Do regression tests & fix bugs
 11. DO NOT add new features to this branch
 12. Update the FAQ
