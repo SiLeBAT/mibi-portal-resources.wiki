@@ -14,6 +14,7 @@
 7. Update master-data, where appropriate & tag (in the master-data repository)
 `````
     >git tag -a ${version_number}
+    >git push --tags
 `````
 8. Create DB migration scripts if necessary (see [Database Schema changes](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model))
 9. Deploy release branch on QA server & run DB migration scripts on QA server
