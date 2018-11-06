@@ -11,7 +11,10 @@
   >git commit -a -m "Bumped version number to ${version_number}"
 `````
 6. Run `npm audit fix`
-7. Update master-data, where appropriate & tag
+7. Update master-data, where appropriate & tag (in the master-data repository)
+`````
+    >git tag -a ${version_number}
+`````
 8. Create DB migration scripts if necessary (see [Database Schema changes](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model))
 9. Deploy release branch on QA server & run DB migration scripts on QA server
 10. Do regression tests & fix bugs
