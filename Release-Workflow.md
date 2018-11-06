@@ -3,6 +3,7 @@
 3. Create a release branch from `develop` (where `${version_number}` is the actual new version number e.g. 1.2):
 ````
     >git checkout -b release-${version_number} develop
+    >git push --set-upstream origin release-1.0.0
 ````
 4. On the `release` branch, update the version using `npm version` (see https://docs.npmjs.com/cli/version - exact command depends on release type i.e. patch, minor or major)
 5. Commit the version bump:
