@@ -20,6 +20,10 @@ The `migrate.sh` script should contain a comment informing the user what version
 of the master-data the script should be run with.  Any additional helper scripts
 should also be placed into this directory and executed programmatically from
 the `migrate.sh` shell script.
+When executing the `migrate.sh` script, the appropriate `NODE_ENV` variable should be set, e.g.
+`````
+>NODE_ENV=qa ./migrate.sh
+`````
 The appropriate commit in the master-data should be tagged as part of the release cycle.
 
 ## The Mibi-Portal data model - version 0.1
