@@ -11,16 +11,16 @@
   >git commit -a -m "Bumped version number to ${version_number}"
 `````
 6. Run `npm audit fix`
-7. Update master-data, where appropriate & tag (in the master-data repository)
+7. Create DB migration scripts if necessary (see [Database Schema changes](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model))
+8. Deploy release branch on QA server & run DB migration scripts on QA server. The NOLAR server will host develop during the release period.
+9. Do regression tests & fix bugs
+10. DO NOT add new features to this branch
+11. Update the FAQ
+12. Update master-data, where appropriate & tag (in the master-data repository)
 `````
     >git tag -a ${version_number}
     >git push --tags
 `````
-8. Create DB migration scripts if necessary (see [Database Schema changes](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model))
-9. Deploy release branch on QA server & run DB migration scripts on QA server. The NOLAR server will host develop during the release period.
-10. Do regression tests & fix bugs
-11. DO NOT add new features to this branch
-12. Update the FAQ
 13. When the state of the release branch is ready to become a real release (bugs fixed & testing gave the OK), merge into master:
 ````
   >git checkout master
