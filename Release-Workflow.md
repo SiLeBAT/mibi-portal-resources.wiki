@@ -16,18 +16,18 @@
 9. Do regression tests & fix bugs
 10. DO NOT add new features to this branch
 11. Update the FAQ
-12. Update master-data, where appropriate & tag (in the master-data repository)
-`````
-    >git tag -a ${version_number}
-    >git push --tags
-`````
-13. When the state of the release branch is ready to become a real release (bugs fixed & testing gave the OK), merge into master:
+12. When the state of the release branch is ready to become a real release (bugs fixed & testing gave the OK), merge into master:
 ````
   >git checkout master
   >git merge --no-ff release-${version_number}
   >git tag -a ${version_number}
 ````
-14. Build & deploy master branch on PROD server: This is handled by the appropriate Jenkins Job.
+13. Build & deploy master branch on PROD server: This is handled by the appropriate Jenkins Job.
+14. Update master-data, where appropriate & tag (in the master-data repository)
+`````
+    >git tag -a ${version_number}
+    >git push --tags
+`````
 15. Run DB migration scripts on PROD server
 16. Merge release branch back into develop:
 ````
