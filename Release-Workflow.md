@@ -21,6 +21,7 @@
   >git checkout master
   >git merge --no-ff release-${version_number}
   >git tag -a ${version_number}
+  >git push
 ````
 13. Build & deploy master branch on PROD server: This is handled by the appropriate Jenkins Job.
 14. Update master-data, where appropriate & tag (in the master-data repository)
