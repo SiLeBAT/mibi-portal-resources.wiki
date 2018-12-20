@@ -7,11 +7,11 @@
     >git push --set-upstream origin release-${version_number}
 ````
 4. On the `release` branch, update the version using `npm version` (see https://docs.npmjs.com/cli/version - exact command depends on release type i.e. patch, minor or major)
-5. Commit the version bump:
+5. Run `npm audit fix`
+6. Commit the version bump:
 ````
   >git commit -a -m "Bumped version number to ${version_number}"
 `````
-6. Run `npm audit fix`
 7. Create DB migration scripts if necessary (see [Database Schema changes](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model))
 8. Deploy release branch on QA server & run DB migration scripts on QA server. The NOLAR server will host develop during the release period.
 9. Do regression tests & fix bugs
