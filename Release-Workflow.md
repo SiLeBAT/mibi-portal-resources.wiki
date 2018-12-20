@@ -1,3 +1,4 @@
+0. !IMPORTANT! Please read: https://nvie.com/posts/a-successful-git-branching-model/ - especially the section 'Release branches'
 1. Decide a commit on `develop` is a release candidate.
 2. Based on the current version number & feature set, determine the new version number (see Semantic Versioning: https://semver.org/)
 3. Create a release branch (one for mibi-server & one for mibi-client) from `develop` (where `${version_number}` is the actual new version number e.g. 1.2):
