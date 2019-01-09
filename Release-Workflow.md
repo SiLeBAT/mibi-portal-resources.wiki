@@ -12,31 +12,32 @@
 ````
   >git commit -a -m "Bumped version number to ${version_number}"
 `````
-7. Create DB migration scripts if necessary (see [Database Schema changes](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model))
-8. Deploy release branch on QA server & run DB migration scripts on QA server. The NOLAR server will host develop during the release period.
-9. Do regression tests & fix bugs
-10. DO NOT add new features to this branch
-11. Update the FAQ
-12. When the state of the release branch is ready to become a real release (bugs fixed & testing gave the OK), merge into master:
+7. Create a label in ZenHub for the release: release-${version-number}
+8. Create DB migration scripts if necessary (see [Database Schema changes](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model))
+9. Deploy release branch on QA server & run DB migration scripts on QA server. The NOLAR server will host develop during the release period.
+10. Do regression tests & fix bugs
+11. DO NOT add new features to this branch
+12. Update the FAQ
+13. When the state of the release branch is ready to become a real release (bugs fixed & testing gave the OK), merge into master:
 ````
   >git checkout master
   >git merge --no-ff release-${version_number}
   >git tag -a ${version_number}
   >git push
 ````
-13. Build & deploy master branch on PROD server: This is handled by the appropriate Jenkins Job.
-14. Update master-data, where appropriate & tag (in the master-data repository)
+14. Build & deploy master branch on PROD server: This is handled by the appropriate Jenkins Job.
+15. Update master-data, where appropriate & tag (in the master-data repository)
 `````
     >git tag -a ${version_number}
     >git push --tags
 `````
-15. Run DB migration scripts on PROD server
-16. Merge release branch back into develop:
+16. Run DB migration scripts on PROD server
+17. Merge release branch back into develop:
 ````
   >git checkout develop
   >git merge --no-ff release-${version_number}
 ````
-17. Delete the release branch:
+18. Delete the release branch:
 ````
   >git branch -d release-${version_number}
 ````
