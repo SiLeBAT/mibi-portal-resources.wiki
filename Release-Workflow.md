@@ -25,7 +25,7 @@
   >git tag -a ${version_number}
   >git push
 ````
-14. Build & deploy master branch on PROD server: This is handled by the appropriate Jenkins Job.
+14. Build & deploy master branch on PROD server: This is handled by the appropriate Jenkins Job. (see [Deployment](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Deployment-of-Mibi-Portal))
 15. Update master-data, where appropriate & tag (in the master-data repository)
 `````
     >git tag -a ${version_number}
