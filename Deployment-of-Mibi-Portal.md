@@ -1,6 +1,13 @@
 ## Automated Deployment
 
+Automated deployment of the MiBi-Portal is done by our Jenkins server.  The Job names are:
+1. mibi-client qa piepline - for the MiBi-Portal client on the QA server (build triggered nightly)
+2. mibi-server qa piepline - for the MiBi-Portal server on the QA server (build triggered nightly)
+3. mibi-portal QA - for the MiBi-Portal client & server on the QA server (build triggered manually)
+4. mibi-client production piepline - for the MiBi-Portal client on the Production server (build triggered manually)
+5. mibi-client production piepline - for the MiBi-Portal client on the Production server (build triggered manually)
 
+The Pipeline scripts (filename: Jenkinsfile) are cloned by the Jenkins server from the environment-config repository found on our GitLab Server & then executed.  For the details please refer to the Jenkinsfile in the environment-config repository under the ci directory.
 
 ## Manual Deployment
 
