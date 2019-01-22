@@ -1,11 +1,13 @@
 ## Automated Deployment
 
 Automated deployment of the MiBi-Portal is done by our Jenkins server.  The Job names are:
-1. mibi-client qa piepline - for the MiBi-Portal client on the QA server (build triggered nightly)
-2. mibi-server qa piepline - for the MiBi-Portal server on the QA server (build triggered nightly)
-3. mibi-portal QA - for the MiBi-Portal client & server on the QA server (build triggered manually)
-4. mibi-client production piepline - for the MiBi-Portal client on the Production server (build triggered manually)
-5. mibi-client production piepline - for the MiBi-Portal client on the Production server (build triggered manually)
+1. mibi-client qa piepline - for the MiBi-Portal client on the QA server (build triggered periodically)
+2. mibi-server qa piepline - for the MiBi-Portal server on the QA server (build triggered periodically)
+3. mibi-portal QA - for the MiBi-Portal client & server on the QA server (runs mibi-client qa piepline & mibi-server qa piepline in sequence) (build triggered nightly)
+4. mibi-client production piepline - builds but does not deploy the MiBi-Portal client on the PRODUCTION server (build triggered manually)
+5. mibi-server production piepline - builds but does not deploy the MiBi-Portal server on the PRODUCTION server (build triggered manually)
+6. mibi-portal production deploy - deploys the MiBi-Portal client & server on the PRODUCTION server and restarts the server.  Requires mibi-client production piepline & mibi-server production piepline to have run beforehand (build triggered manually)
+7. mibi-portal PRODUCTION - for the MiBi-Portal client & server on the PRODUCTION server (runs mibi-client production piepline, mibi-server production piepline & mibi-portal production deploy in sequence) (build triggered manually)
 
 The Pipeline scripts (filename: Jenkinsfile) are cloned by the Jenkins server from the environment-config repository found on our GitLab Server & then executed.  For the details please refer to the Jenkinsfile in the environment-config repository under the ci directory.
 
