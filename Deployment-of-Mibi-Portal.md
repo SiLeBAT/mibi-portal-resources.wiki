@@ -1,4 +1,8 @@
-state: 26th Feb 2018
+## Automated Deployment
+
+
+
+## Manual Deployment
 
 ### create archives, local:
 
