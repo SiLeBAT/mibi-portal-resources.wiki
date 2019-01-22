@@ -6,7 +6,11 @@
     >git checkout -b release-${version_number} develop
     >git push --set-upstream origin release-${version_number}
 ````
-4. On the `release` branch, update the version using `npm version` (see https://docs.npmjs.com/cli/version - exact command depends on release type i.e. patch, minor or major)
+4. On the `release` branch, update the version using `npm version` with the `--no-git-tag-version` flag set (see https://docs.npmjs.com/cli/version - exact command depends on release type i.e. patch, minor or major)
+`````
+>npm --no-git-tag-version version [major|minor|patch]
+`````
+
 5. Run `npm audit fix`
 6. Commit the version bump:
 ````
