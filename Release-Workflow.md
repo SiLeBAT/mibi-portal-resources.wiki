@@ -35,7 +35,7 @@
     >git tag -a ${version_number}
     >git push --tags
 `````
-16. Run DB migration scripts on PROD server
+16. Run DB migration scripts on PROD server.  This is done using the appropriate Jenkins job.(see [Database](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model)) 
 17. Merge release branch back into develop:
 ````
   >git checkout develop
