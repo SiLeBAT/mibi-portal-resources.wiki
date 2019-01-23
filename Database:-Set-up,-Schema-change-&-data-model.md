@@ -26,5 +26,10 @@ When executing the `migrate.sh` script, the appropriate `NODE_ENV` variable shou
 `````
 The appropriate commit in the master-data should be tagged as part of the release cycle.
 
+Please note that there are Jenkins Jobs that will perform the DB migration automatically:
+1. mibi-portal db migration QA
+2. mibi-portal db migration PRODUCTION
+
+
 ## The Mibi-Portal data model - version 0.1
 ![ERD.v.0.1](https://github.com/SiLeBAT/mibi-portal-resources/blob/master/ERD.0.1.png)
