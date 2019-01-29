@@ -23,9 +23,6 @@ excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 ### update npm
 * `npm install npm@6.1.0 -g`
 
-## Angular CLI
-* `npm install @angular/cli -g`
-
 ## argon2 on Linux/Mac for mibi-portal-server
 For the library 'argon2' to compile it's C Code properly it is necessary to pre-install:
 #### 'build-essentials' on a linux machine
