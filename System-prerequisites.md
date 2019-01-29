@@ -1,16 +1,18 @@
 ## node (8.11.3)
 https://nodejs.org/download/release/v8.11.3/
 ## npm (6.1.0?)
-### configuration for Mac (for using npm without sudo)
+### configuration for Linux/Mac (for using npm without sudo)
 excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 #### Tell npm to install packages to home
 * `npm config set prefix ~/npm`
 #### Fix your paths
-* `nano ~/.bash_profile`
+* `nano ~/.bashrc` for Linux
+* `nano ~/.bash_profile` for Mac
 * add these lines and save:
 * * export PATH="$PATH:$HOME/npm/bin"
 * * export NODE_PATH="$NODE_PATH:$HOME/npm/lib/node_modules"
-* `. ~/.bash_profile`
+* `. ~/.bashrc` for Linux
+* `. ~/.bash_profile` for Mac
 #### Take ownership
 * `sudo chown -R $USER:`\`id -g -n $USER\`` ~/.npm`
 #### Reinstall your global packages if any
