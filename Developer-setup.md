@@ -1,5 +1,6 @@
 #### Recommended developer environment:  
 Visual Studio Code
+* Recommended plugins: 'open in browser', 'npm', 'TSLint', 'stylelint', 'SCSS Formatter', 'HTML Boilerplate', 'GitLens', 'ESLint', 'Debugger for Chrome', 'Azure Cosmos DB', 'Angular v7 snippets'
 
 #### Initial setup:
 
