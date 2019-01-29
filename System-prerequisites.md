@@ -4,7 +4,7 @@ https://git-scm.com/download
 ## node with npm (8.11.3)
 https://nodejs.org/download/release/v8.11.3/
 
-## npm (6.1.0?)
+## npm (tested with 6.1.0)
 ### configuration for Linux/Mac (for using npm without sudo)
 excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 #### Tell npm to install packages to home
@@ -21,7 +21,7 @@ excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 * `sudo chown -R $USER:`\`id -g -n $USER\`` ~/.npm`
 #### Reinstall your global packages if any
 ### update npm
-* `npm install npm@latest -g`
+* `npm install npm@6.1.0 -g`
 
 ## Angular CLI (tested with 6.1.0?)
 * `npm install @angular/cli -g`
