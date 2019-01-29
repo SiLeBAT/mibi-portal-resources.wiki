@@ -20,7 +20,7 @@ excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 ## Angular CLI (tested with 6.1.0?)
 `npm install @angular/cli -g`
 
-## MongoDB (3.4.7)
+## MongoDB (3.4.7 / 3.4.19)
 
 ## argon2 on Linux
 For the library 'argon2' it is necessary to pre-install 'build-essentials' on a linux machine, then the C code of argon2 will be compiled correctly. Eventually - if argon2 still does not compile - 'npm rebuild' or 'npm install' may help
