@@ -23,7 +23,7 @@ excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 ### update npm
 * `npm install npm@6.1.0 -g`
 
-## Angular CLI (tested with 6.1.0?)
+## Angular CLI
 * `npm install @angular/cli -g`
 
 ## argon2 on Linux/Mac for mibi-portal-server
