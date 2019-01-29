@@ -23,7 +23,7 @@ excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 ### update npm
 * `npm install npm@6.1.0 -g`
 
-## argon2 on Linux/Mac for mibi-portal-server
+## argon2 for mibi-portal-server
 For the library 'argon2' to compile it's C Code properly it is necessary to pre-install:
 #### 'build-essentials' on a linux machine
 Eventually - if argon2 still does not compile - 'npm rebuild' or 'npm install' may help
@@ -32,6 +32,8 @@ shortcut for installing the tools:
 * `./mibi-portal-server/npm install`
 * follow prompt and install the tools, then install again to build argon2:
 * `./mibi-portal-server/npm install`
+#### 'windows-build-tools' on a Windows machine
+* `npm install -g --production windows-build-tools`
 
 ## MongoDB (3.4.7 / 3.4.19)
 https://www.mongodb.com/download-center/community
