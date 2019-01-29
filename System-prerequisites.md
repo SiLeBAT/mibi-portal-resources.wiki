@@ -1,5 +1,9 @@
-## node (8.11.3)
+## git
+https://git-scm.com/download
+
+## node with npm (8.11.3)
 https://nodejs.org/download/release/v8.11.3/
+
 ## npm (6.1.0?)
 ### configuration for Linux/Mac (for using npm without sudo)
 excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
@@ -17,17 +21,20 @@ excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 * `sudo chown -R $USER:`\`id -g -n $USER\`` ~/.npm`
 #### Reinstall your global packages if any
 ### update npm
-`npm install npm@latest -g`
+* `npm install npm@latest -g`
 
 ## Angular CLI (tested with 6.1.0?)
-`npm install @angular/cli -g`
+* `npm install @angular/cli -g`
+
+## argon2 on Linux/Mac for mibi-portal-server
+For the library 'argon2' to compile it's C Code properly it is necessary to pre-install:
+#### 'build-essentials' on a linux machine
+Eventually - if argon2 still does not compile - 'npm rebuild' or 'npm install' may help
+#### 'Command Line Developer Tools' on a Mac
+shortcut for installing the tools:
+* `./mibi-portal-server/npm install`
+* follow prompt and install the tools, then install again to build argon2:
+* `./mibi-portal-server/npm install`
 
 ## MongoDB (3.4.7 / 3.4.19)
 https://www.mongodb.com/download-center/community
-
-## git
-https://git-scm.com/download
-
-## argon2 on Linux
-For the library 'argon2' it is necessary to pre-install 'build-essentials' on a linux machine, then the C code of argon2 will be compiled correctly. Eventually - if argon2 still does not compile - 'npm rebuild' or 'npm install' may help
-### Command Line Developer Tools
