@@ -11,7 +11,7 @@ Please note that we follow the GitFlow branching model: http://nvie.com/posts/a-
 
 ## Day to day work
 
-This workflow is default workflow, applicable when one developer with Repository access works on a ticket detailing a user story. (Please note, that this workflow is likely to change once we have our Code review & CI server set-up)
+This workflow is default workflow, applicable when one developer with Repository access works on a ticket detailing a user story. As we use Gerrit as a CR tool, we follow the standard Gerrit workflow.  Please see an example here: https://review.gerrithub.io/Documentation/intro-gerrit-walkthrough.html
 
 1. Make sure all your local branches are up-to-date:
 
@@ -59,11 +59,16 @@ $ git pull
 
 7. Test the feature on the developer machine & if working do a code review with one of your fellow developers
 
-8. Push your accepted changes to the develop branch
+8. Push your accepted changes to the develop branch & wait for the review
 
-`$ git push origin develop`
+`$ git push origin HEAD:refs/for/develop`
 
-9. Delete your local branch
+9. If additional changes are required after the review, integrate these with 
+`git commit --amend`
+and push again
+`$ git push origin HEAD:refs/for/develop`
+
+10. Once done, delete your local branch
 
 `$ git branch -d feature/123`
 
