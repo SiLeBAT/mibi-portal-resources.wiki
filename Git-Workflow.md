@@ -3,6 +3,14 @@ Please note that we follow the GitFlow branching model: http://nvie.com/posts/a-
 
 # Basic Git Workflow
 
+## Cloning the repository
+
+1. Clone the repository from the Gerrit server: 
+
+`git clone "https://review.gerrithub.io/SiLeBAT/mibi-portal-client" && (cd "mibi-portal-client" && mkdir -p .git/hooks && curl -Lo `git rev-parse --git-dir`/hooks/commit-msg https://review.gerrithub.io/tools/hooks/commit-msg; chmod +x `git rev-parse --git-dir`/hooks/commit-msg)`
+
+## Day to day work
+
 This workflow is default workflow, applicable when one developer with Repository access works on a ticket detailing a user story. (Please note, that this workflow is likely to change once we have our Code review & CI server set-up)
 
 1. Make sure all your local branches are up-to-date:
