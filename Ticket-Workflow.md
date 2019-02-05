@@ -2,16 +2,16 @@
 |Label|Description|Colour|
 |-----|-----------|------|
 |Breaking Change| Ticket breaks the API & therefore requires new Major version|#ff00ff|
-|Bug|A bug.  Bzzzz. Is allowed to go straight to the top of the Product Backlog. Tickets of this type require a new Patch version||
-|Devops|This is a devops & infrastructure related ticket||
-|Discarded|This ticket has been discarded||
-|Duplicate|This ticket is a duplicate. It should be closed and the duplicate should be linked in a comment||
-|Epic|EPIC!!!  A grouping of related tickets.  EPIC!!!||
-|production|This ticket affects the PRODCUTION system & therefore master branch||
-|release-XXX|This ticket affects the release branch with the version number XXX||
-|Story|This is a User story describing a feature request.  Tickets of this type require a new Minor version||
-|Task|This is a (mostly) technical task which is neither a bug nor a feature (e.g. urgent refactoring). Ticket of this type should be kept to a minimum - most refactoring should be done within Bug or Story tickets||
-|Twin|This is a ticket affecting both the client and the server repositories||
+|Bug|A bug.  Bzzzz. Is allowed to go straight to the top of the Product Backlog. Tickets of this type require a new Patch version|#ee0701|
+|Devops|This is a devops & infrastructure related ticket|#92efeb|
+|Discarded|This ticket has been discarded|#5319e7|
+|Duplicate|This ticket is a duplicate. It should be closed and the duplicate should be linked in a comment|#cccccc|
+|Epic|EPIC!!!  A grouping of related tickets.  EPIC!!!|#3E4B9E|
+|production|This ticket affects the PRODCUTION system & therefore master branch|#0eba17|
+|release-XXX|This ticket affects the release branch with the version number XXX|different depending on release version number|
+|Story|This is a User story describing a feature request.  Tickets of this type require a new Minor version|#e5982b|
+|Task|This is a (mostly) technical task which is neither a bug nor a feature (e.g. urgent refactoring). Ticket of this type should be kept to a minimum - most refactoring should be done within Bug or Story tickets|#1d76db|
+|Twin|This is a ticket affecting both the client and the server repositories|#e99695|
 
 
 ## Ticket states
