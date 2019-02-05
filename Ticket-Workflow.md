@@ -1,6 +1,7 @@
 ## Ticket types
 |Label|Description|
-Breaking Change Requires new Major Version 1 open issue or pull request
+|Breaking Change| Requires new Major Version|
+
 Bug A bug 21 open issues and pull requests
 Devops This is a devops & infrastructure related ticket 2 open issues and pull requests
 Discarded Ticket has been discarded
