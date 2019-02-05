@@ -48,7 +48,7 @@ $ git pull
 ````
 6. Merge the feature onto develop (with the no-ff flag set)
 
-`$ git merge --no-ff feature/123`
+`$ git merge feature/123`
 
 7. Test the feature on the developer machine & if working do a code review with one of your fellow developers
 
