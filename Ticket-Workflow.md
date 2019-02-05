@@ -10,7 +10,7 @@
 |production|This ticket affects the PRODCUTION system & therefore master branch|
 |release-XXX|This ticket affects the release branch with the version number XXX|
 |Story|This is a User story describing a feature request|
-|Task|This is a (mostly) technical task which is neither a bug nor a feature (e.g. urgent refactoring).  Should be kept to a minmum|
+|Task|This is a (mostly) technical task which is neither a bug nor a feature (e.g. urgent refactoring).  Should be kept to a minimum|
 |Twin|This is a ticket affecting both the client and the server|
 
 
