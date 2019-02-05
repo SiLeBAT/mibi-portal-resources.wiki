@@ -7,8 +7,9 @@ Please note that we follow the GitFlow branching model: http://nvie.com/posts/a-
 
 1. Clone the repository from the Gerrit server: 
 
-`git clone "https://review.gerrithub.io/SiLeBAT/mibi-portal-client" && (cd "mibi-portal-client" && mkdir -p .git/hooks && curl -Lo `git rev-parse --git-dir`/hooks/commit-msg https://review.gerrithub.io/tools/hooks/commit-msg; chmod +x `git rev-parse --git-dir`/hooks/commit-msg)`
-
+````
+git clone "https://review.gerrithub.io/SiLeBAT/mibi-portal-client" && (cd "mibi-portal-client" && mkdir -p .git/hooks && curl -Lo `git rev-parse --git-dir`/hooks/commit-msg https://review.gerrithub.io/tools/hooks/commit-msg; chmod +x `git rev-parse --git-dir`/hooks/commit-msg)`
+````
 ## Day to day work
 
 This workflow is default workflow, applicable when one developer with Repository access works on a ticket detailing a user story. As we use Gerrit as a CR tool, we follow the standard Gerrit workflow.  Please see an example here: https://review.gerrithub.io/Documentation/intro-gerrit-walkthrough.html
