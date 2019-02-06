@@ -62,7 +62,9 @@ N.B. For a great introduction on how to conduct a code review, see https://mtlyn
 and push again
 `$ git push origin HEAD:refs/for/develop`
 
-9. Once done, delete your local branch
+9. When the CR returns a +2, submit the Pull request using the GerritHub interface (https://review.gerrithub.io).  GerritHub will forward the change to GitHub.
+
+10. Finally delete your local branch
 
 `$ git branch -d feature/123`
 
