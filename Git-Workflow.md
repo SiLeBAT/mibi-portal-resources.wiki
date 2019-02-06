@@ -42,14 +42,17 @@ This is the initial commit
 
 Ticket: #0
 ````
-5. Checkout develop & make sure it's up-to-date
+5. Checkout develop, make sure it's up-to-date.
 ````
 $ git checkout develop
 $ git pull
 ````
-6. Merge the feature onto develop (with the no-ff flag set)
+6. Rebase the feature branch.  Fix merge commits if necessary.
 
-`$ git merge feature/123`
+````
+$ git checkout feature/123
+$ git rebase develop
+````
 
 7. Test the feature on the developer machine & if working do a code review with one of your fellow developers
 
