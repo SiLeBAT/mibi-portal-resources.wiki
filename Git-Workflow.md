@@ -51,7 +51,7 @@ $ git checkout feature/123
 $ git rebase develop
 ````
 
-7. Test the feature on the developer machine & if working push your accepted changes to the develop branch & wait for the review
+7. Test the feature on the developer machine & if working push your accepted changes to the develop branch, set a Reviewer via the GerritHub Web interface & wait for the review
 
 `$ git push origin HEAD:refs/for/develop`
 
