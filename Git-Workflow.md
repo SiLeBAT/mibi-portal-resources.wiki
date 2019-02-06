@@ -51,20 +51,18 @@ $ git checkout feature/123
 $ git rebase develop
 ````
 
-7. Test the feature on the developer machine & if working do a code review with one of your fellow developers
-
-8. Push your accepted changes to the develop branch & wait for the review
+7. Test the feature on the developer machine & if working push your accepted changes to the develop branch & wait for the review
 
 `$ git push origin HEAD:refs/for/develop`
 
 N.B. For a great introduction on how to conduct a code review, see https://mtlynch.io/human-code-reviews-1/
 
-9. If additional changes are required after the review, integrate these with 
+8. If additional changes are required after the review, integrate these with 
 `git commit --amend`
 and push again
 `$ git push origin HEAD:refs/for/develop`
 
-10. Once done, delete your local branch
+9. Once done, delete your local branch
 
 `$ git branch -d feature/123`
 
