@@ -32,7 +32,7 @@
 14. Build & deploy master branch on PROD server: This is handled by the appropriate Jenkins Job. (see [Deployment](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Deployment-of-Mibi-Portal))
 15. Update master-data, where appropriate & tag (in the master-data repository)
 `````
-    >git tag -a ${version_number}
+    >git tag -a v${version_number}
     >git push --tags
 `````
 16. Run DB migration scripts on PROD server.  This is done using the appropriate Jenkins job.(see [Database](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model)) 
