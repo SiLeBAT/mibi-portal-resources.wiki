@@ -25,7 +25,8 @@
 13. When the state of the release branch is ready to become a real release (bugs fixed & testing gave the OK), merge into master:
 ````
   >git checkout master
-  >git merge --no-ff release-${version_number}
+  >git pull
+  >git merge release-${version_number}
   >git tag -a v${version_number}
   >git push
 ````
