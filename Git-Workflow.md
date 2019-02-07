@@ -31,13 +31,13 @@ $ git status
 $ git commit
 ````
 
-4. When you're convinced that your feature is working, all the conditions of satisfaction and the definition of done are met: Squash all your commits on your feature branch (e.g. using interactive rebase or soft reset). Please make sure that your commit messages are appropriate and well formatted (here are some good guidelines: https://chris.beams.io/posts/git-commit/).  Most important is the inclusion of the ticket number in the Git commit message body under the "Ticket" key. For example for the ticket number #0, the Git commit message would look something like this:
+4. When you're convinced that your feature is working, all the conditions of satisfaction and the definition of done are met: Squash all your commits on your feature branch (e.g. using interactive rebase or soft reset). Please make sure that your commit messages are appropriate and well formatted (here are some good guidelines: https://chris.beams.io/posts/git-commit/).  Most important is the inclusion of the ticket number in the Git commit message body under the "Ticket" key. For example for the ticket number #0 from the mibi-portal-client repository, the Git commit message would look something like this:
 ````
 Initial commit
 
 This is the initial commit
 
-Ticket: #0
+Ticket: mpc#0
 ````
 5. Checkout develop, make sure it's up-to-date.
 ````
