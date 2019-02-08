@@ -12,6 +12,7 @@
 |Story|This is a User story describing a feature request.  Tickets of this type require a new Minor version|#e5982b|
 |Task|This is a (mostly) technical task which is neither a bug nor a feature (e.g. urgent refactoring). Ticket of this type should be kept to a minimum - most refactoring should be done within Bug or Story tickets|#1d76db|
 |Twin|This is a ticket affecting both the client and the server repositories|#e99695|
+|Future-proof| This ticket describes an idea or innovation that might be of interest |#f7e68f|
 
 
 ## Ticket states
