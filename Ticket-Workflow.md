@@ -3,7 +3,7 @@
 |-----|-----------|------|
 |Breaking Change| Ticket breaks the API & therefore requires new Major version|#ff00ff|
 |Bug|A bug.  Bzzzz. Is allowed to go straight to the top of the Product Backlog. Tickets of this type require a new Patch version|#ee0701|
-|DB update| This Ticket requires an update to the db (usually includes a migration script entry)||
+|DB update| This Ticket requires an update to the db (usually includes a migration script entry)|#bfdadc|
 |Devops|This is a devops & infrastructure related ticket|#92efeb|
 |Discarded|This ticket has been discarded|#5319e7|
 |Duplicate|This ticket is a duplicate. It should be closed and the duplicate should be linked in a comment|#cccccc|
