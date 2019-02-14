@@ -36,13 +36,15 @@ Initial commit
 
 This is the initial commit
 
-Ticket: mpc#0
+Ticket: SiLeBAT/mibi-portal-client#0
 ````
-Please note that each repository has its own unique identifier.  These are at the time of writing:
-* mibi-portal-client = mpc
-* mibi-portal-server = mps
-* fcl-client = fclc
-* fcl-server = fcls
+You need to specify the `SiLeBAT/mibi-portal-client`-prefix only if the you are committing to another repository.
+
+You also can you multiple references. If you are going to commit e.g. something to mibi-portal-server and you want to reference the above ticket and the ticket #5 from mibi-portal-server you can use:
+
+`Ticket: #5 SiLeBAT/mibi-portal-client#0`
+
+Please note: A ticket reference may not be preceeded by an non space character.
 
 5. Checkout develop, make sure it's up-to-date.
 ````
