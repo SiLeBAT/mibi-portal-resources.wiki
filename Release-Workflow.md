@@ -13,7 +13,7 @@
 `````
 6. Commit the version bump:
 ````
-  >git commit -a -m "Bumped version number to ${version_number}"
+  >git commit -a -m "Bumped version number to v${version_number}"
 `````
 7. Create a label in ZenHub for the release: release-${version-number}
 8. Create DB migration scripts if necessary (see [Database Schema changes](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model))
