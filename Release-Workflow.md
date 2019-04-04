@@ -6,7 +6,7 @@
     >git checkout -b release-${version_number} develop
     >git push --set-upstream origin release-${version_number}
 ````
-4. Run `npm audit fix`
+4. For the master-data repository, decide which commit on 'develop' should be used for the next release and merge this commit into the 'release-next' branch in the repository (master-data has no version numbers)
 5. On the `release` branch, update the version using `npm version` with the `--no-git-tag-version` flag set (see https://docs.npmjs.com/cli/version - exact command depends on release type i.e. patch, minor or major)
 `````
 >npm --no-git-tag-version version [major|minor|patch]
