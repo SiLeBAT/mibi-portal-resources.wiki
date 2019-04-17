@@ -22,7 +22,7 @@
 ````
   >git commit -a -m "Bumped version number to v${version_number}"
 `````
-6. Create a label in ZenHub for the release: release-${version-number}
+6. In ZenHub: rename the client & server release-snapshot to client-${version-number} & server-${version-number}, respectively.  Create new client-snapshot & server-snapshot releases.
 7. Deploy release branch on QA server. The NOLAR server could host develop during the release period.
 
 ### `DATA_REPO`
