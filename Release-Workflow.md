@@ -49,7 +49,6 @@
 ````
 2. Build & deploy master branch on PROD server: This is handled by the appropriate Jenkins Job. (see [Deployment](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Deployment-of-Mibi-Portal))
 
-2. Run DB migration scripts on PROD server.  This is done using the appropriate Jenkins job.(see [Database](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model)) 
 
 ## Release candidate post-deployment
 
@@ -63,3 +62,4 @@
 ````
   >git branch -d release-${version_number}
 ````
+3. In the mibi-portal server codebase, rename the folder admin-util/migration/next-release folder to 'to{version}' and create a new, empty next-release folder.  Commit the change.
