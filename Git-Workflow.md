@@ -8,7 +8,7 @@ Please note that we follow the GitFlow branching model: http://nvie.com/posts/a-
 1. Clone the repository from the Gerrit server: 
 
 ````
-git clone "https://review.gerrithub.io/SiLeBAT/mibi-portal-client" && (cd "mibi-portal-client" && mkdir -p .git/hooks && curl -Lo `git rev-parse --git-dir`/hooks/commit-msg https://review.gerrithub.io/tools/hooks/commit-msg; chmod +x `git rev-parse --git-dir`/hooks/commit-msg)`
+git clone "https://review.gerrithub.io/SiLeBAT/mibi-portal-client" && (cd "mibi-portal-client" && mkdir -p .git/hooks && curl -Lo `git rev-parse --git-dir`/hooks/commit-msg https://review.gerrithub.io/tools/hooks/commit-msg; chmod +x `git rev-parse --git-dir`/hooks/commit-msg)
 ````
 ## Day to day work
 
