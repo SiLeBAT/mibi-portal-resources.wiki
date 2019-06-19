@@ -20,6 +20,7 @@
 `````
 5. Commit the version bump:
 ````
+  >git add .
   >git commit -a -m "Bumped version number to v${version_number}"
 `````
 6. In ZenHub: rename the client & server release-snapshot to client-${version-number} & server-${version-number}, respectively.  Create new client-snapshot & server-snapshot releases.
