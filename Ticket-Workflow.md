@@ -9,8 +9,8 @@
 |Duplicate|This ticket is a duplicate. It should be closed and the duplicate should be linked in a comment|#cccccc|
 |Epic|A grouping of related tickets|#3E4B9E|
 |production|This ticket affects the PRODUCTION system & therefore master branch|#0eba17|
-|Refactoring|This ticket is for developers only
-|Regression|A regression bug - this feature used to work |#ff2f5f|
+|Refactoring|This ticket is for developers only||
+|Regression|A regression bug - this feature used to work|#ff2f5f|
 |release-XXX|This ticket affects the release branch with the version number XXX|different depending on release version number|
 |Story|This is a User story describing a feature request.  Tickets of this type require a new Minor version|#e5982b|
 |Task|This is a (mostly) technical task which is neither a bug nor a feature (e.g. urgent refactoring). Ticket of this type should be kept to a minimum - most refactoring should be done within Bug or Story tickets|#1d76db|
