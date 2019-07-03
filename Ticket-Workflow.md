@@ -36,7 +36,7 @@ Order in the Product Backlog shows the priority of a ticket and is defined by th
 * **New Issue -> Icebox**  
 If the outcome of the grooming results in a 'nice to have' feature but unclear if it will be implemented
 * **Refactoring -> In Progress**  
-Entered and administrated by developers according to their needs. Only one Refactoring Ticket at a time is allowed in In Progress
+Entered and administrated by developers according to their needs
 * **Product Backlog -> In Progress**  
 Done by each Developer
 * **In Progress -> Code Review**  
