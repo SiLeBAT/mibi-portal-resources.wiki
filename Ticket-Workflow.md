@@ -20,8 +20,10 @@
 ## Ticket states
 - New Issue
 - Icebox
+- Refactoring
 - Product Backlog
 - In Progress
+- Code Review
 - Review/QA
 - Done
 - Closed
