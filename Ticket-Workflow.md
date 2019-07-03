@@ -29,3 +29,18 @@
 - Closed
 
 ## Ticket state transitions
+* **New Issue -> Product Backlog**  
+Grooming of the 'New Issue' Tickets by product owner and involved developers.  
+Order in the Product Backlog shows the priority of a ticket and is defined by the product owner
+* **New Issue -> Icebox**  
+If the outcome of the grooming results in a 'nice to have' feature but unclear if it will be implemented
+* **Refactoring**  
+Entered and administrated by developers according to their needs
+* **Product Backlog -> In Progress**  
+Done by each Developer
+* **In Progress -> Code Review**  
+Done by each Developer after implementing a ticket
+* **Code Review -> Review/QA**  
+Done by each Developer after the Code Review accepts the implementation of the feature
+* **Review/QA -> Done**  
+Product Owner tests the implemented feature and moves the ticket to 'Done' if the feature is accepted.
