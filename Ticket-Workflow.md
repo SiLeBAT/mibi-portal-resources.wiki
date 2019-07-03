@@ -2,12 +2,12 @@
 |Label|Description|Colour|
 |-----|-----------|------|
 |Breaking Change| Ticket breaks the API & therefore requires new Major version|#ff00ff|
-|Bug|A bug.  Bzzzz. Is allowed to go straight to the top of the Product Backlog. Tickets of this type require a new Patch version|#ee0701|
+|Bug|A bug.  Is allowed to go straight to the top of the Product Backlog. Tickets of this type require a new Patch version|#ee0701|
 |DB update| This Ticket requires an update to the db (usually includes a migration script entry)|#bfdadc|
 |Devops|This is a devops & infrastructure related ticket|#92efeb|
 |Discarded|This ticket has been discarded|#5319e7|
 |Duplicate|This ticket is a duplicate. It should be closed and the duplicate should be linked in a comment|#cccccc|
-|Epic|EPIC!!!  A grouping of related tickets.  EPIC!!!|#3E4B9E|
+|Epic|A grouping of related tickets.|#3E4B9E|
 |production|This ticket affects the PRODUCTION system & therefore master branch|#0eba17|
 |Regression| A regression bug - this feature used to work |#ff2f5f|
 |release-XXX|This ticket affects the release branch with the version number XXX|different depending on release version number|
