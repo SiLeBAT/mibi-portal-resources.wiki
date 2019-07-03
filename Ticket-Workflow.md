@@ -39,7 +39,7 @@ Entered and administrated by developers according to their needs
 * **Product Backlog -> In Progress**  
 Done by each Developer
 * **In Progress -> Code Review**  
-Done by each Developer after implementing a ticket
+Done by each Developer after implementing a ticket, [our Git Workflow](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Git-Workflow)
 * **Code Review -> Review/QA**  
 Done by each Developer after the Code Review accepts the implementation of the feature
 * **Review/QA -> Done**  
