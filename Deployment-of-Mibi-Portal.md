@@ -1,6 +1,9 @@
 ## Automated Deployment
 
-Automated deployment of the MiBi-Portal is done by our Jenkins server.  The Job names are:
+Automated deployment of the MiBi-Portal and the FCL-Portal is done by our Jenkins server.  The Job names are:
+
+**MiBi-Portal**
+
 1. mibi-client qa pipeline - for the MiBi-Portal client on the QA server (build triggered periodically)
 2. mibi-server qa pipeline - for the MiBi-Portal server on the QA server (build triggered periodically)
 3. mibi-portal QA - for the MiBi-Portal client & server on the QA server (runs mibi-client qa pipeline & mibi-server qa pipeline in sequence) (build triggered nightly)
@@ -9,9 +12,18 @@ Automated deployment of the MiBi-Portal is done by our Jenkins server.  The Job 
 6. mibi-portal production deploy - deploys the MiBi-Portal client & server on the PRODUCTION server and restarts the server.  Requires mibi-client production pipeline & mibi-server production pipeline to have run beforehand (build triggered manually)
 7. mibi-portal PRODUCTION - for the MiBi-Portal client & server on the PRODUCTION server (runs mibi-client production pipeline, mibi-server production pipeline & mibi-portal production deploy in sequence) (build triggered manually)
 
-The Pipeline scripts (filename: Jenkinsfile) are cloned by the Jenkins server from the environment-config repository found on our GitLab Server & then executed.  For the details please refer to the Jenkinsfile in the environment-config repository under the ci directory.
+**FCL-Portal**
 
-## Manual Deployment
+1. fcl-client qa pipeline - for the FCL-Portal client on the QA server (build triggered periodically)
+2. fcl-server qa pipeline - for the FCL-Portal server on the QA server (build triggered periodically)
+3. fcl-client audit pipeline - for the FCL-Portal client on the audit server (build triggered periodically)
+4. fcl-server audit pipeline - for the FCL-Portal server on the audit server (build triggered periodically)
+5. fcl data - for deploying the master data to the FCL backend database (build triggered manually)
+
+
+The Pipeline scripts (filename: Jenkinsfile) are cloned by the Jenkins server from the pipelines repository found on our GitLab Server & then executed.  For the details please refer to the Jenkinsfile in the pipelines repository under the corresponding projects directory.
+
+## Manual Deployment (if still applicable)
 
 ### create archives, local:
 
