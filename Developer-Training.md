@@ -3,8 +3,12 @@
 * Unit testing
 * Testing with Cypress
 * Docker
-* security issues, OWASP (to be defined)
+* Security issues, OWASP (to be defined)
 * Architecture, example our backend
+* CSS, flex and grids
+* Angular components (presentation, container, layout)
+* Redux again?
+* Tools and workflow for creating diagrams (architecture, component, sequence)
 
 ### Schedule
 |Date|Topic|Speaker|
