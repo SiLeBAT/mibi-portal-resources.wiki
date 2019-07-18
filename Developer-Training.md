@@ -2,6 +2,7 @@
 * git
 * Unit testing
 * Testing with Cypress
+* Docker
 
 ### Schedule
 |Date|Topic|Speaker|
