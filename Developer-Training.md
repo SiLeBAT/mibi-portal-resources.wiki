@@ -4,6 +4,7 @@
 * Testing with Cypress
 * Docker
 * security issues, OWASP (to be defined)
+* Architecture, example our backend
 
 ### Schedule
 |Date|Topic|Speaker|
