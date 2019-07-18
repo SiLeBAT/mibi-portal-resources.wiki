@@ -9,6 +9,7 @@
 * Angular components (presentation, container, layout)
 * Redux again?
 * Tools and workflow for creating diagrams (architecture, component, sequence)
+* SonarQube
 
 ### Schedule
 |Date|Topic|Speaker|
