@@ -3,6 +3,7 @@
 * Unit testing
 * Testing with Cypress
 * Docker
+* security issues, OWASP (to be defined)
 
 ### Schedule
 |Date|Topic|Speaker|
