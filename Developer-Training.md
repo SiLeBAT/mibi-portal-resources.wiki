@@ -10,6 +10,7 @@
 * Redux again?
 * Tools and workflow for creating diagrams (architecture, component, sequence)
 * SonarQube
+* TDD
 
 ### Schedule
 |Date|Topic|Speaker|
