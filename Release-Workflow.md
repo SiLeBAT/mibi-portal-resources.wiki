@@ -9,12 +9,11 @@
 ### `APP_REPOS`
 1. Decide a commit on `develop` is a release candidate.
 2. Based on the current version number & feature set, determine the new version number (see Semantic Versioning: https://semver.org/). The ZenHub Release Report can aid in identifying features currently found in the snapshot.
-3. Create a release branch from `develop` (where `${version_number}` is the actual new version number e.g. 1.2) for each of the `APP_REPOS`:
+3. Create a release branch from `develop` (where `${version_number}` is the actual new version number e.g. 1.2) for each of the `APP_REPOS` and rename the snapshot to rc-${version_number} in ZenHub:
 ````
     >git checkout -b release-${version_number} develop
     >git push --set-upstream origin release-${version_number}
 ````
-3.1. In ZenHub rename the snapshot to rc.
 4. On the `release` branch, update the version using `npm version` with the `--no-git-tag-version` flag set (see https://docs.npmjs.com/cli/version - exact command depends on release type i.e. patch, minor or major)
 `````
 >npm --no-git-tag-version version [major|minor|patch]
