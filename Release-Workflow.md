@@ -23,7 +23,7 @@
   >git add .
   >git commit -a -m "Bumped version number to v${version_number}"
 `````
-6. In ZenHub: rename the client & server release-snapshot to client-${version-number} & server-${version-number}, respectively.  Create new client-snapshot & server-snapshot releases.
+6. In ZenHub: rename the client & server release-snapshot to client-rc-${version-number} & server-rc-${version-number}, respectively.  Create new client-snapshot & server-snapshot releases.
 7. Deploy release branch on QA server. The NOLAR server could host develop during the release period.
 
 ### `DATA_REPO`
@@ -64,3 +64,4 @@
   >git branch -d release-${version_number}
 ````
 3. In the mibi-portal server codebase, rename the folder admin-util/migration/next-release folder to 'to{version}' and create a new, empty next-release folder.  Commit the change.
+4. In ZenHub: rename the client-rc-${version-number} & server-rc-${version-number} to client-${version-number} & server-${version-number}, respectively. 
