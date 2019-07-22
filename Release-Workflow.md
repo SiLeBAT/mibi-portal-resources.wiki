@@ -22,6 +22,7 @@
 ````
   >git add .
   >git commit -a -m "Bumped version number to v${version_number}"
+  >git push
 `````
 6. In ZenHub: rename the client & server release-snapshot to client-rc-${version-number} & server-rc-${version-number}, respectively.  Create new client-snapshot & server-snapshot releases.
 7. Deploy release branch on QA server using the appropriate Jenkins Job. The NOLAR server could host develop during the release period.
