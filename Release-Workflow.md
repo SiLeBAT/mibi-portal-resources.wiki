@@ -6,10 +6,10 @@
 
 ## Release candidate preparation
 
-### `APP_REPOS`
+### `APP_REPOS & DATA_REPO`
 1. Decide a commit on `develop` is a release candidate.
-2. Based on the current version number & feature set, determine the new version number (see Semantic Versioning: https://semver.org/). The ZenHub Release Report can aid in identifying features currently found in the snapshot.
-3. Create a release branch from `develop` (where `${version_number}` is the actual new version number e.g. 1.2) for each of the `APP_REPOS`:
+2. Based on the current version number & feature set, determine the new version number (see Semantic Versioning: https://semver.org/). For the `APP_REPOS` the ZenHub Release Report can aid in identifying features currently found in the snapshot.
+3. Create a release branch from `develop` (where `${version_number}` is the actual new version number e.g. 1.2) for each of the `REPOS`:
 ````
     >git checkout -b release-${version_number} develop
     >git push --set-upstream origin release-${version_number}
@@ -24,12 +24,7 @@
   >git commit -a -m "Bumped version number to v${version_number}"
 `````
 6. In ZenHub: rename the client & server release-snapshot to client-rc-${version-number} & server-rc-${version-number}, respectively.  Create new client-snapshot & server-snapshot releases.
-7. Deploy release branch on QA server. The NOLAR server could host develop during the release period.
-
-### `DATA_REPO`
-
-1. Decide which commit on `develop` should be used for the next release and merge this commit into the `release-next` branch in the repository (master-data has no version numbers)
-2. Run DB migration scripts on QA server.
+7. Deploy release branch on QA server using the appropriate Jenkins Job. The NOLAR server could host develop during the release period.
 
 ## Release candidate testing
 1. Do regression tests & fix bugs
