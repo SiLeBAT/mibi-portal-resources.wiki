@@ -9,7 +9,7 @@ A developer working full-time should therefore manage approximately 72 man-hours
 |Project|Product Owner (PO)|Scrum Master (SM)|Development Team (Devs)|
 |-------|-------------|------------|----------------|
 |MiBi-Portal|AF|DT|AF, DT, BL, MR, IG|
-|fcl-Portal|MG|DT|MG, DT, BL, MR, IG|
+|fcl-Portal|MG|DT|MG, DT, BL, MR, IG, AF|
 
 # Events
 
