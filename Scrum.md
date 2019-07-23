@@ -33,10 +33,11 @@ happy that they can estimate the Story, or all of the subtasks, they are estimat
 ### Open Points
 * Time for daily scrum
 * Story points or hours for estimation?
-* Definition of Done
-* Definition of Ready
+* Definition of Done needed? 
+* Definition of Ready needed?
 * How to deal with bugs
 * How to deal with technical debt
-* Acceptance criteria
+* Acceptance criteria needed?
 * Releases and Release Backlog
 * Lost Thursday (2 Grooming sessions: fcl & mibi? Bug Triage?)
+* Should Sprint Goals be defined?
