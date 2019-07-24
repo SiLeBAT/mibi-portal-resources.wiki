@@ -14,7 +14,8 @@ A developer working full-time should therefore manage approximately 72 man-hours
 # Events
 
 ## Grooming (Friday)
-* Go through Tickets in the New Issues lane and groom. During the grooming process, the ticket details are discussed and enough information regarding the desired feature is gathered to allow for the developers to estimate the feature. * Tickets in the New Issues, Bug and Technical Backlog are prioritized and estimated using Planning poker.
+* Go through Tickets in the New Issues lane and groom. During the grooming process, the ticket details are discussed and enough information regarding the desired feature is gathered to allow for the developers to estimate the feature.
+* Tickets in the New Issues, Bug and Technical Backlog are prioritized and estimated using Planning poker.
 * Tickets in New Issues are then moved by the Product owner to it's appropriate place in the Product Backlog (PB).  That is the ordering of tickets in the PB is determined by the Product owner.
 * The goal of the grooming is to have a full enough PB to cover ~2 Sprints.
 
