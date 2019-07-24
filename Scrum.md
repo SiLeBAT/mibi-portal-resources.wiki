@@ -21,7 +21,7 @@ A developer working full-time should therefore manage approximately 72 man-hours
 * The goal of the grooming is to have a full enough PB to cover ~2 Sprints.
 
 ## Sprint Planning (Friday)
-* Once the Product Backlog is sufficiently full (~2 Sprints), tickets for one Sprint are moved into the Sprint Backlog and assigned to a developer.
+* Once the Product Backlog is sufficiently full (~2 Sprints), tickets for one Sprint are moved into the Sprint Backlog and assigned to the developers and testers.
 * If need be, a Story ticket can be sub-divided into technical subtasks.
 * Some tickets (decided during the planning) from the Bug and Technical Backlog are also moved to the Sprint Backlog and assigned to a developer.
 
