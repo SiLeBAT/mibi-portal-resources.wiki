@@ -99,3 +99,5 @@ A developer working full-time should therefore manage approximately 72 man-hours
 * Releases and Release Backlog
 * Lost Thursday (2 Grooming sessions: fcl & mibi? Bug Triage?)
 * Should Sprint Goals be defined?
+* Should we add a documentation lane for modifying or add wikis and docs?
+* Should we split Sprint planning in first Part with Product Owner (Picking tickets) and second part without Product Owner (Create Sub Tasks, Assign Developers to Tickets)?
