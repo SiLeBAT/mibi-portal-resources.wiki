@@ -29,7 +29,6 @@ Update library:
 |angular2-uuid|1.1.1|DATE|NUMBER|NUMBER|TEXT|
 |core-js|2.5.7|DATE|NUMBER|NUMBER|TEXT|
 |file-saver|1.3.8|DATE|NUMBER|NUMBER|TEXT|
-|hammerjs|2.0.8|DATE|NUMBER|NUMBER|TEXT|
 |handsontable|4.0.0|DATE|NUMBER|NUMBER|TEXT|
 |html5-history-api|4.2.10|DATE|NUMBER|NUMBER|TEXT|
 |jquery|3.4.0|DATE|NUMBER|NUMBER|TEXT|
