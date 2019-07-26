@@ -1,3 +1,20 @@
+# Workflow
+
+Add new library:
+
+* Library: Add
+* Version: Add
+* Last Update: Add release date of used version
+* Downloads: Add number of people downloaded the used version
+* CVE-Issues
+* Used for: Add short description of what the library is used for in the code
+
+Update library:
+
+* Version: Update to new version
+* Last Update: Update to release date of new version
+* CVE-Issues
+
 # Mibi-Portal-Client
 
 |Library|Version|Last Update|Downloads|CVE-Issues|Used for|
