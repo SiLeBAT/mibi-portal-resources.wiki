@@ -38,7 +38,7 @@ A developer working full-time should therefore manage approximately 72 man-hours
 ## Board lanes
 
 ### New Issues
-* Tickets: User Stories
+* Tickets: User Stories, non-technical Tasks
 * Created by: Product Owner
 * Grooming: 
   * Discussed, estimated, prioritized
@@ -54,7 +54,7 @@ A developer working full-time should therefore manage approximately 72 man-hours
   * Assigned to a developer
 
 ### Technical Backlog
-* Tickets: Refactoring Tickets, Tasks
+* Tickets: Refactoring Tickets, technical Tasks
 * Created by: Developers
 * Grooming: Discussed, estimated, prioritized
 * Sprint Planning:
