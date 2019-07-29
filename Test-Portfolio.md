@@ -10,8 +10,8 @@ One of the advantages of automated tests is to provide the developer with feedba
 1. Slow Tests - these will run during the nightly build
 2. Fast Tests - these will run during development and continuous build
 
-What is fast & what is slow? It is difficult to give an exact number for the speed for an individual test, and there as several factors influencing this.  For one the test framework used.
-Tests executed by the Cypress framework are ALWAY slow.  Jest tests can be either.
+What is fast & what is slow? It is difficult to give an exact number for the speed for an individual test, and there are several factors influencing this.  For one the test framework used.
+Tests executed by the Cypress framework are ALWAYS slow.  Jest tests can be either.
 Another factor influencing test speed is whether architectural boundaries are crossed during the execution of the test.  With this I mean:
 1. Accessing the filesystem
 2. Accessing the DB
@@ -28,7 +28,7 @@ As a general heuristic, the entire test suite of Fast tests (2) should run throu
 
 # Things to test
 1. Use-cases: proper e2e Tests (Using Cypress, therefore SLOW)
-2. Functional logic ( mostly Jest - traditional Unit tests, most likely FAST)
+2. Functional logic (mostly Jest - traditional Unit tests, most likely FAST)
 3. Communication across architectural boundaries (Jest & Cypress - lets call these integration tests - SLOW)
 4. The Presentation layer. Using cypress and/or snapshot testing (i.e. DOM structure 6 attributes. Can be either SLOW or FAST)
 
