@@ -1,17 +1,6 @@
 ## Automated Deployment
 
-Automated deployment of the MiBi-Portal and the FCL-Portal is done by our Jenkins server.  The Job names are:
-
-**MiBi-Portal**
-
-1. mibi-client qa pipeline - for the MiBi-Portal client on the QA server (build triggered periodically)
-2. mibi-server qa pipeline - for the MiBi-Portal server on the QA server (build triggered periodically)
-3. mibi-portal QA - for the MiBi-Portal client & server on the QA server (runs mibi-client qa pipeline & mibi-server qa pipeline in sequence) (build triggered nightly)
-4. mibi-client production pipeline - builds but does not deploy the MiBi-Portal client on the PRODUCTION server (build triggered manually)
-5. mibi-server production pipeline - builds but does not deploy the MiBi-Portal server on the PRODUCTION server (build triggered manually)
-6. mibi-portal production deploy - deploys the MiBi-Portal client & server on the PRODUCTION server and restarts the server.  Requires mibi-client production pipeline & mibi-server production pipeline to have run beforehand (build triggered manually)
-7. mibi-portal PRODUCTION - for the MiBi-Portal client & server on the PRODUCTION server (runs mibi-client production pipeline, mibi-server production pipeline & mibi-portal production deploy in sequence) (build triggered manually)
-
+Automated deployment of the MiBi-Portal and the FCL-Portal is done by our Jenkins server.
 **FCL-Portal**
 
 1. fcl-client qa pipeline - for the FCL-Portal client on the QA server (build triggered periodically)
