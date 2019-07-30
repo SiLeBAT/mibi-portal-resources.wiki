@@ -62,7 +62,6 @@
 ````
 3. In the mibi-portal server codebase, rename the folder admin-util/migration/next-release folder to 'to{version}' and create a new, empty next-release folder.  Commit the change.
 4. In ZenHub: rename the client-rc-${version-number} & server-rc-${version-number} to client-${version-number} & server-${version-number}, respectively. 
-5. On the jenkins server, change the default deployed branches back to develop for the job: mibi-portal Nightly
 
 
 # Artifact keys
