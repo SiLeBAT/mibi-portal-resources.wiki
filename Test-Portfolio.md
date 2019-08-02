@@ -26,6 +26,15 @@ As a general heuristic, the entire test suite of Fast tests (2) should run throu
 3. Validation: Ensure the results of the test are correct. These results may include explicit outputs captured during execution or state changes in the system.
 4. Cleanup: Restore the overall test system to the pre-test state. This restoration permits another test to execute immediately after this one.
 
+# When to write tests
+A developer should aim to cover most cases using fast (Unit) tests. If a higher-level (slow) test spots an error and there's no lower-level (fast) test failing, you need to write a lower-level test.
+
+When implementing a story ticket, start out with writing a fast Unit test.  Cover the happy path as well as edge cases.  If a story covers a more complicated UI interaction, write a Cypress e2e test.
+
+When implementing a bug ticket, try to write a test first that covers the bug.  Then fix it.
+
+When implementing refactoring tickets. try and make sure that the core to be refactored is covered by tests.
+
 # Things to test
 1. Use-cases: proper e2e Tests (Using Cypress, therefore SLOW)
 2. Functional logic (mostly Jest - traditional Unit tests, most likely FAST)
