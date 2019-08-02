@@ -41,7 +41,7 @@ As a general heuristic, the entire test suite of Fast tests (2) should run throu
 3. Communication across architectural boundaries (Jest & Cypress - lets call these integration tests - SLOW)
 4. The Presentation layer. Using cypress and/or snapshot testing (i.e. DOM structure 6 attributes. Can be either SLOW or FAST)
 
-Note that there may be some overlap in these (i.e. e2e Tests generally test 3 & 4 as well). A developer should aim to cover most cases using fast (Unit) tests. If a higher-level (slow) test spots an error and there's no lower-level (fast) test failing, you need to write a lower-level test.
+Note that there may be some overlap in these (i.e. e2e Tests generally test 3 & 4 as well). A developer should aim to cover most cases using FAST (Unit/snapshot) tests. If a SLOW test spots an error and there's no FAST test failing, you need to write a FAST test if possible.
 
 # Some things to avoid when writing tests
 1. Having test cases depend on system state manipulated from previously executed test cases (i.e., you should always start a unit test from a known and pre-configured state).
