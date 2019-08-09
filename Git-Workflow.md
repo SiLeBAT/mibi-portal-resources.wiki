@@ -18,19 +18,20 @@ This workflow is default workflow, applicable when one developer with Repository
 
 `(on develop)$ git pull`
 
-2. Create a new feature branch off the develop branch, using the following branch name structure: feature/[ticketnumber] e.g.
+2. Create a new story branch off the develop branch, using the following branch name structure: story/[ticketnumber] e.g.
 
-`(on develop)$ git checkout -b feature/123 develop`
+`(on develop)$ git checkout -b story/123 develop`
 
+### Working without subtasks
 
-3. Code & commit away happily on your local feature branch. Commits could be done e.g. via
+3. Code & commit away happily on your local story branch. Commits could be done e.g. via
 ````
-(on feature branch)$ git add .
-(on feature branch)$ git status
-(on feature branch)$ git commit
+(on story branch)$ git add .
+(on story branch)$ git status
+(on story branch)$ git commit
 ````
 
-4. When you're convinced that your feature is working, all the conditions of satisfaction and the definition of done are met: Squash all your commits on your feature branch (e.g. using interactive rebase or soft reset). Please make sure that your commit messages are appropriate and well formatted (here are some good guidelines: https://chris.beams.io/posts/git-commit/).  Most important is the inclusion of the ticket number in the Git commit message body under the "Ticket" key. For example for the ticket number #0 from the mibi-portal-client repository (each Ticket is linked to a repository), the Git commit message would look something like this:
+4. When you're convinced that your story is working, all the conditions of satisfaction and the definition of done are met: Squash all your commits on your story branch (e.g. using interactive rebase or soft reset). Please make sure that your commit messages are appropriate and well formatted (here are some good guidelines: https://chris.beams.io/posts/git-commit/).  Most important is the inclusion of the ticket number in the Git commit message body under the "Ticket" key. For example for the ticket number #0 from the mibi-portal-client repository (each Ticket is linked to a repository), the Git commit message would look something like this:
 ````
 Initial commit
 
@@ -48,19 +49,19 @@ Please note: A ticket reference may not be preceeded by an non space character.
 
 5. Checkout develop, make sure it's up-to-date.
 ````
-(on feature branch)$ git checkout develop
+(on story branch)$ git checkout develop
 (on develop)$ git pull
 ````
-6. Rebase the feature branch.  Fix merge commits if necessary.
+6. Rebase the story branch.  Fix merge commits if necessary.
 
 ````
-(on develop)$ git checkout feature/123
-(on feature branch)$ git rebase develop
+(on develop)$ git checkout story/123
+(on story branch)$ git rebase develop
 ````
 
-7. Test the feature on the developer machine & if working push your accepted changes to the develop branch, set a Reviewer via the GerritHub Web interface & wait for the review
+7. Test the story on the developer machine & if working push your accepted changes to the develop branch, set a Reviewer via the GerritHub Web interface & wait for the review
 
-`(on feature branch)$ git push origin HEAD:refs/for/develop`
+`(on story branch)$ git push origin HEAD:refs/for/develop`
 
 N.B. For a great introduction on how to conduct a code review, see https://mtlynch.io/human-code-reviews-1/
 
@@ -71,16 +72,16 @@ and push again
 
 9. When the CR returns a +2, submit the Pull request using the GerritHub interface (https://review.gerrithub.io).  GerritHub will forward the change to GitHub.
 
-10. Finally pull the changes into develop to make sure it's up to date & delete the feature branch
+10. Finally pull the changes into develop to make sure it's up to date & delete the story branch
 
 `````
-(on feature branch)$ git checkout develop
+(on story branch)$ git checkout develop
 (on develop)$ git pull
-(on develop)$ git branch -d feature/123
+(on develop)$ git branch -d story/123
 `````
 
 ### TODO
 1. External developer workflow
-2. Workflow for multiple developers on same feature branch 
+2. Workflow for multiple developers on same story branch 
 
 
