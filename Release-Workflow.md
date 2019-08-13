@@ -55,6 +55,7 @@
 ````
   >git checkout develop
   >git merge --no-ff release-${version_number}
+  >git push
 ````
 2. Delete the release branch:
 ````
