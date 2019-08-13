@@ -37,7 +37,7 @@
 
 ### `APP_REPOS` & `DATA_REPO`
 
-1. When the state of the release branch is ready to become a real release (bugs fixed & testing gave the OK), merge into master (note ${version_number} variable in the `DATA_REPO` has the value 'next'):
+1. When the state of the release branch is ready to become a real release (bugs fixed & testing gave the OK), merge into master:
 ````
   >git checkout master
   >git pull
@@ -51,7 +51,7 @@
 ## Release candidate post-deployment
 
 ### `APP_REPOS` & `DATA_REPO`
-1. Merge release branch back into develop (note ${version_number} variable in the `DATA_REPO` has the value 'next'):
+1. Merge release branch back into develop:
 ````
   >git checkout develop
   >git merge --no-ff release-${version_number}
@@ -60,8 +60,7 @@
 ````
   >git branch -d release-${version_number}
 ````
-3. In the mibi-portal server codebase, rename the folder admin-util/migration/next-release folder to 'to{version}' and create a new, empty next-release folder.  Commit the change.
-4. In ZenHub: rename the client-rc-${version-number} & server-rc-${version-number} to client-${version-number} & server-${version-number}, respectively. 
+3. In ZenHub: rename the client-rc-${version-number} & server-rc-${version-number} to client-${version-number} & server-${version-number}, respectively. 
 
 
 # Artifact keys
