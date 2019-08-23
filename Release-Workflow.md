@@ -64,7 +64,7 @@
 3. In ZenHub: rename the client-rc-${version-number} & server-rc-${version-number} to client-${version-number} & server-${version-number}, respectively. 
 
 
-# Artifact keys
+# Release configuration
 |Date|Client|Server|Data|Config|
 |----|------|------|----|------|
 |13.08.2019|1.3.0|2.0.0|1.0.0|1.0.0|
