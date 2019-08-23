@@ -42,8 +42,9 @@
   >git checkout master
   >git pull
   >git merge release-${version_number}
-  >git tag -a v${version_number}
   >git push
+  >git tag -a v${version_number}
+  >git push origin v{version_number}
 ````
 2. Build & deploy master branch on PROD server: This is handled by the appropriate Jenkins Job. (see [Deployment](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Deployment-of-Mibi-Portal))
 
