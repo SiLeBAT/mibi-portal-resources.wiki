@@ -61,7 +61,9 @@
 ````
   >git branch -d release-${version_number}
 ````
-3. In ZenHub: rename the client-rc-${version-number} & server-rc-${version-number} to client-${version-number} & server-${version-number}, respectively. 
+3. In ZenHub: rename the client/server/data/config-rc-${version-number} to client/server/data/config-${version-number}. 
+
+4. Update the Release configuration table below.
 
 
 # Release configuration
