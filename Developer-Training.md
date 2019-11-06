@@ -15,5 +15,5 @@
 ### Schedule
 |Date|Topic|Speaker|
 |----|-----|-------|
-|11.10|||
+|15.11|Git|MR|
 |22.10|Security Knowledge Framework|BL|
