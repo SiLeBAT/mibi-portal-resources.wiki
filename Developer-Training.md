@@ -16,4 +16,4 @@
 |Date|Topic|Speaker|
 |----|-----|-------|
 |11.10|||
-|20.09|Security Knowledge Framework|BL|
+|22.10|Security Knowledge Framework|BL|
