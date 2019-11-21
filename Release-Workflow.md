@@ -3,7 +3,6 @@
 * The repositories `mibi-portal-client`& `mibi-portal-server` will from now on be referred to as the `APP_REPOS`
 * The repository `environmental-configs` will from now on be referred to as the `CONFIG_REPO`
 * The repository `master-data` will from now on be referred to as the `DATA_REPO`
-* The repository `environment-configs` will from now on be referred to as the `CONFIG_REPO`
 
 ## Release candidate preparation
 
