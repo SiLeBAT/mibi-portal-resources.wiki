@@ -35,7 +35,7 @@
 
 ## Release candidate deployment
 
-### `APP_REPOS` & `DATA_REPO`
+### `APP_REPOS & DATA_REPO & CONFIG_REPO`
 
 1. When the state of the release branch is ready to become a real release (bugs fixed & testing gave the OK), merge into master:
 ````
@@ -51,7 +51,7 @@
 
 ## Release candidate post-deployment
 
-### `APP_REPOS` & `DATA_REPO`
+### `APP_REPOS & DATA_REPO & CONFIG_REPO`
 1. Merge release branch back into develop:
 ````
   >git checkout develop
