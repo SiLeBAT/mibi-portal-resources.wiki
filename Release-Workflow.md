@@ -61,7 +61,7 @@
 ````
   >git branch -d release-${version_number}
 ````
-3. In ZenHub: rename the client/server/data/config-rc-${version-number} to client/server/data/config-${version-number}. 
+3. In ZenHub -> Reports -> Release Reports: rename the client-/server-/data-/config-rc-${version-number} releases to client-/server-/data-/config-${version-number}. 
 
 4. Update the Release configuration table below.
 
@@ -73,3 +73,4 @@
 |19.08.2019|1.3.0|2.0.1|1.0.1|1.0.0|
 |11.09.2019|1.3.0|2.0.1|1.0.2|1.0.0|
 |21.11.2019|2.0.0|3.0.0|1.1.0|1.1.0|
+|15.01.2020|2.0.0|3.0.0|1.2.0|1.1.0|
