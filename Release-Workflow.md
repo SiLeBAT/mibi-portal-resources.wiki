@@ -24,7 +24,7 @@
   >git commit -a -m "Bumped version number to v${version_number}"
   >git push
 `````
-6. In ZenHub: rename the client/server/data/config release-snapshot to client/server/data/config-rc-${version-number}.  Create new client/server/data/config-snapshot releases.
+6. In ZenHub -> Reports -> Release Reports: rename the client-/server-/data-/config-snapshot releases to client-/server-/data-/config-rc-${version-number}.  Create new client-/server-/data-/config-snapshot releases.
 7. Deploy release branch on the nolar host using a parameterized `mibi-portal nightly` jenkins job - change the default deployed branches to the appropriate versions. 
 
 ## Release candidate testing
