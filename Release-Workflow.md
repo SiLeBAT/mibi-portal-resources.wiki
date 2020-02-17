@@ -40,7 +40,7 @@
 ````
   >git checkout master
   >git pull
-  >git merge release-${version_number}
+  >git merge --no-ff release-${version_number}
   >git push
   >git tag -a v${version_number}
   >git push origin v${version_number}
