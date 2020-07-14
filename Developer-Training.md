@@ -1,5 +1,4 @@
 ### List of Topics
-* git
 * Unit testing
 * Testing with Cypress
 * Docker
@@ -11,6 +10,8 @@
 * Tools and workflow for creating diagrams (architecture, component, sequence)
 * SonarQube
 * TDD
+* Continuous Integration/Deployment
+* Angular Elements
 
 ### Schedule
 |Date|Topic|Speaker|
