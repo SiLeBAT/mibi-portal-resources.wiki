@@ -70,9 +70,9 @@ argon2 >=0.23 comes with prebuild binaries. On a windows machine these has to be
 
 This procedure has to be repeated every time the node_modules directory is cleaned.
 
-# MongoDB (3.4.7 / 3.4.19)
+# MongoDB (4.2.3 / 4.2.9)
 
-https://www.mongodb.com/download-center/community
+https://www.mongodb.com/try/download/community
 
 ## Install on MacOS
 
