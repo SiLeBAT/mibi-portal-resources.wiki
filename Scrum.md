@@ -13,19 +13,19 @@ A developer working full-time should therefore manage approximately 72 man-hours
 
 # Events
 
-## Grooming (Friday)
+## Grooming 
 * Go through Tickets in the New Issues lane and groom. During the grooming process, the ticket details are discussed and enough information regarding the desired feature is gathered to allow for the developers to estimate the feature.
 * Tickets in New Issues are then moved and prioritized by the Product owner to it's appropriate place in the Product Backlog (PB). That is the ordering of tickets in the PB is determined by the Product owner.
 * Tickets in the Bug and Technical Backlog are prioritized.
 * Tickets in the Product, Bug and Technical Backlog are estimated using Planning poker.
 * The goal of the grooming is to have a full enough PB to cover ~2 Sprints.
 
-## Sprint Planning (Friday)
+## Sprint Planning 
 * Once the Product Backlog is sufficiently full (~2 Sprints), tickets for one Sprint are moved into the Sprint Backlog and assigned to the developers.
 * If need be, a Story ticket can be sub-divided into technical subtasks.
 * Some tickets (decided during the planning) from the Bug and Technical Backlog are also moved to the Sprint Backlog and assigned to a developer.
 
-## Daily Scrum (Daily 11am)
+## Daily Scrum (Mon, Wed, Fri @13:00)
 * Take place daily @TBD.
 * What did I complete yesterday that contributed to the team meeting our sprint goal?
 * What do I plan to complete today to contribute to the team meeting our sprint goal?
