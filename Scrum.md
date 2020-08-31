@@ -26,7 +26,6 @@ A developer working full-time should therefore manage approximately 72 man-hours
 * Some tickets (decided during the planning) from the Bug and Technical Backlog are also moved to the Sprint Backlog and assigned to a developer.
 
 ## Daily Scrum (Mon, Wed, Fri @13:00)
-* Take place daily @TBD.
 * What did I complete yesterday that contributed to the team meeting our sprint goal?
 * What do I plan to complete today to contribute to the team meeting our sprint goal?
 * Do I see any impediment that could prevent me or the team from meeting our sprint goal?
