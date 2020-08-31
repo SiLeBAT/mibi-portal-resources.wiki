@@ -31,8 +31,79 @@ A developer working full-time should therefore manage approximately 72 man-hours
 * What do I plan to complete today to contribute to the team meeting our sprint goal?
 * Do I see any impediment that could prevent me or the team from meeting our sprint goal?
 
-## Sprint Review and Retrospective (Wednesday)
-* Each member of the dev team presents the completed User story to the rest of the team, using the QA server. 
+## Sprint Review
+1. Everyone gathers in font of a computer with ZenHub open.
+
+2. Create a new Sprint (milestone in ZenHub)
+
+3. A Developer from the project takes command of the computer
+
+4. For each ticket Developer worked on in the DONE lane:
+   1. Open ticket.
+     Sanity Check: Is the ticket assigned to the current Sprint?
+     Is the ticket assigned to the right Release?
+     Has the ticket been estimated?
+     If not fix these errors if necessary.
+
+   2. Provides context for the ticket and shows the functionality on the appropriate QA Server.
+
+   3. The Product Owner approves or disapproves of the functionality.
+     If the Product Owner disapproves, Developer creates a new ticket with an appropriate heading and place the ticket at the bottom of the 
+     NEW ISSUES lane.
+
+   4. Close the Ticket
+5. Once Developer has closed all her/his tickets in the DONE lane, control of the computer passes to the next Developer in the project.
+The next Developer proceeds as described above (Step 3).
+Once all Developer have presented their work, the DONE lane should be empty.
+
+6. A Tester from the project takes command of the computer
+
+7. For each ticket assigned to Tester in the REVIEW/QA lane, briefly discuss reasons
+for not finishing QA in order to identify bottlenecks in the process of underlying structural problems in the workflow.
+Dependent on circumstances deal with the ticket appropriately (Is it no longer necessary - just close it. Should the review still take place - move the ticket to a new Sprint etc.)
+**Amend the Tickets Milestone attribute and Release attribute as necessary.**
+
+8. Once Tester has amended all her/his tickets in the REVIEW/QA lane, control of the computer passes to the next Tester in the project.
+The next Tester proceeds as described above (Step 6).
+Repeat until all tickets in the REVIEW/QA lane have been amended.
+
+9. A Developer from the project takes command of the computer
+
+10. For each ticket assigned to Developer in the CODE REVIEW lane, briefly discuss reasons
+for not finishing CR in order to identify bottlenecks in the process of underlying structural problems in the workflow.
+Dependent on circumstances deal with the ticket appropriately (Is it no longer necessary - just close it. Should the code review still take place - move the ticket to a new Sprint etc.)
+**Amend the Tickets Milestone attribute, Release attribute as necessary.**
+
+11. Once Developer has amended all her/his tickets in the CODE REVIEW  lane, control of the computer passes to the next Developer in the project.
+The next Developer proceeds as described above (Step 9).
+Repeat until all tickets in the CODE REVIEW lane have been amended.
+
+12. A Developer from the project takes command of the computer
+
+13. For each ticket assigned to Developer in the IN PROGRESS lane, briefly discuss reasons
+for not finishing coding in order to identify bottlenecks in the process of underlying structural problems in the workflow.
+Dependent on circumstances deal with the ticket appropriately (Is it no longer necessary - just close it. Is the code change still necessary - move the ticket to a new Sprint etc.)
+**Amend the Tickets Milestone attribute, Release attribute as necessary.**
+
+14. Once Developer has amended all her/his tickets in the IN PROGRESS  lane, control of the computer passes to the next Developer in the project.
+The next Developer proceeds as described above (Step 12).
+Repeat until all tickets in the IN PROGRESS lane have been amended.
+
+15. Product Owner from the project takes command of the computer
+
+16. For each ticket in the SPRING BACKLOG lane, Team briefly discusses if the ticket is still a priority against the other
+Backlog items and act accordingly (Either keep the Ticket in the SPRING BACKLOG  or move back to the PRODUCT/BUG/TECHNICAL BACKLOG )
+**Amend the Tickets Milestone attribute, Release attribute as necessary.**
+
+17. Once Product Owner has clarified the position of each ticket in the SPRINT BACKLOG, the sprint should be closed:
+Go to Reports, Burndown report and select: Close this Milestone.
+SANITY CHECK: Are Milestone Start and Due dates properly set?
+
+18. Repeat the Steps 3 - 13 with the remaining Project.
+
+19. Proceed to the Sprint Retrospective.
+
+## Sprint Retrospective
 * Sprint Retrospective: What went well during the sprint? What did not go well? What could be improved for better productivity in the next sprint?
 
 ## Board lanes
