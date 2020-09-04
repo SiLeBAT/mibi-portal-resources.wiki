@@ -1,10 +1,5 @@
 # Recommended developer Visual Studio Code Plugins
-* 'Open In Default Browser'
-* 'Git History', 'GitLens'
-* 'Version Lens'
-* 'HTML Preview', 'Markdown Preview Enhanced'
-* 'ESLint', 'TSLint', 'stylelint', 'markdownlint', 'Beautify css/sass/cscc/less'
-* 'Debugger for Chrome'
+See here: https://github.com/SiLeBAT/fg43-softwareDev/wiki/Developer-setup
 
 # Initial setup:
 
