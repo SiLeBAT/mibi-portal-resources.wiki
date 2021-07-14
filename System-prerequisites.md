@@ -1,36 +1,28 @@
 For general prerequisites see here: https://github.com/SiLeBAT/fg43-softwareDev/wiki/Developer-setup
 
-# argon2 for mibi-portal-server
+# argon2 for mibi-portal-server, master-data
 
-## Pre-Installation
+These steps are only necessary if somehow the prebuilt argon2 libraries do not work on your local system.
 
-For the library 'argon2' to compile it's C Code properly it is necessary to pre-install:
+## Install build tools
+
+For the library 'argon2' to compile it's C Code properly it is necessary to install:
 
 ### 'build-essentials' on a linux machine
 
-Eventually - if argon2 still does not compile - 'npm rebuild' or 'npm install' may help
+* `apt install build-essential`
 
 ### 'Command Line Developer Tools' on a Mac
-
-shortcut for installing the tools:
-* `./mibi-portal-server/npm install`
-* follow prompt and install the tools, then install again to build argon2:
-* `./mibi-portal-server/npm install`
 
 ### 'windows-build-tools' on a Windows machine
 
 * `npm install -g --production windows-build-tools`
 
-## Post-Installation
+## Build argon2
 
-### Windows machine
+Make sure you have a clean installation: `npm ci`
 
-argon2 >=0.23 comes with prebuild binaries. On a windows machine these has to be recompiled:
-
-* `./mibi-portal-server/rm node_modules/argon2/lib/binding/argon2.node`
-* `./mibi-portal-server/npm rebuild`
-
-This procedure has to be repeated every time the node_modules directory is cleaned.
+* `npm rebuild argon2 --build-from-source`
 
 # MongoDB (4.2.3 / 4.2.9)
 
