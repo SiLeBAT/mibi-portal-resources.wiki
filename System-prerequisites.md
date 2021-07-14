@@ -18,6 +18,13 @@ For the library 'argon2' to compile it's C Code properly it is necessary to inst
 
 * `npm install -g --production windows-build-tools`
 
+If setup hangs after Python installation you can alternatively install the tools manually:
+
+* Download *Buildtools für Visual Studio 2019*: https://visualstudio.microsoft.com/de/downloads/
+* Install *Visual Studio Build Tools 2017*
+* Use *Visual C++-Buildtools* workload
+* Run `npm config set msvs_version 2017`
+
 ## Build argon2
 
 Make sure you have a clean installation: `npm ci`
