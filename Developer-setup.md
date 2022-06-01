@@ -1,35 +1,133 @@
-# Recommended developer Visual Studio Code Plugins
-See here: https://github.com/SiLeBAT/fg43-softwareDev/wiki/Developer-setup
+# Contents
 
-# Initial setup:
+* [Setup prerequisites and repositories](#setup-prerequisites-and-repositories)
+* [Start mongoDB](#start-mongoDB)
+* [Initial setup](#initial-setup)
+* [Start the mibi-portal](#start-the-mibi-portal)
+* [Add a test user](#add-a-test-user)
+* [Run unit tests](#run-unit-tests)
+* [Run integration and e2e tests](#run-integration-and-e2e-tests)
+* [Start the admin-util](#start-the-admin-util)
 
-* System prerequisites see https://github.com/SiLeBAT/mibi-portal-resources/wiki/System-prerequisites
-* clone the develop branch of the client  
+# Setup prerequisites and repositories
+
+* See here: https://github.com/SiLeBAT/fg43-softwareDev/wiki/Developer-setup
+* System prerequisites see: https://github.com/SiLeBAT/mibi-portal-resources/wiki/System-prerequisites
+* Clone the develop branch of the client repository  
   `$ git clone -b develop https://github.com/SiLeBAT/mibi-portal-client.git`
-  
-* clone the develop branch of the server  
+* Clone the develop branch of the server repository  
   `$ git clone -b develop https://github.com/SiLeBAT/mibi-portal-server.git`
+* Clone the develop branch of the data repository  
+  `$ git clone -b develop https://gitlab.bfr.berlin/Toelle/master-data.git`
 
-# mongoDB setup:
-See [Database set-up](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Database:-Set-up,-Schema-change-&-data-model)
+# Start mongoDB
 
-# mibi-portal-server:
-* start MongoDB server 
-* cd \<mibi-portal-server-path\>
-* run `npm install`
-* run mibi-portal server:  
-  `$ npm run serve`
+* `mongod --dbpath <path to data directory> --auth`
 
-# mibi-portal-client:
-* cd \<mibi-portal-client-path\>
-* run `npm install`
-* run client process  
-  `$ npm run serve`
+# Initial setup
 
-run in browser (e.g. chrome)  
-`http://localhost:4200`
+## Setup master-data
 
+* `cd master-data`
+* Setup configs:
+  * `cp -r local-configs/* config`
+  * Adjust configs in `config` folder if necessary
+* `npm ci`
+* `npm run build`
+* `npm run start`
+* Copy master-data to server:
+  * `mkdir ../mibi-portal-server/data`
+  * `cp data/file/* ../mibi-portal-server/data`
+
+## Setup mibi-portal-server
+
+* `cd mibi-portal-server`
+* Setup configs:
+  * `cp -r local-configs/* config`
+  * Adjust configs in `config` folder if necessary
+
+# Start the mibi-portal
+
+## Start mibi-portal-server
+
+* `cd mibi-portal-server`
+* `npm ci`
+* `npm run serve`
+
+## Start mibi-portal-client
+
+* `cd mibi-portal-client`
+* `npm ci`
+* `npm run serve`
+
+## Run the app
+
+* Navigate to: http://localhost:4200
+
+# Add a test user
+
+## Register new user
+
+* Navigate to http://localhost:4200
+* Register as a new user
+
+## Activate new user
+
+* With Robo 3T:
+  * Add a new connection with credentials: 
+    * authentication db: `admin`
+    * user name: `dbOwner43`
+    * password: `localOwner`
+  * Connect
+* With mongo-express: See [Start the admin-util](#start-the-admin-util)
+* Navigate to: `epilab/users`
+* Edit the document for of the new user:
+  * `"enabled"`: `true`
+  * `"adminEnabled"`: `true`
+  * Save
+* You should now be able to login into the mibi-portal
+
+# Run unit tests
+
+* `cd mibi-portal-server` or `cd mibi-portal-client`
+* `npm ci`
+* `npm run test`
+
+# Run integration and e2e tests
+
+## Setup test db
+
+* `cd master-data`
+* `npm ci`
+* `npm run build`
+* `NODE_ENV=integration npm run start:test`
+
+## Start test server
+
+* `cd mibi-portal-server`
+* `npm ci`
+* `npm run build`
+* `NODE_ENV=integration npm run start`
+
+## Run integration tests
+
+* `cd mibi-portal-server`
+* `npm run test:integration`
+
+## Run e2e tests
+
+* `cd mibi-portal-client`
+* `npm ci`
+* `npm run start`
+* `npm run test:e2e`
+
+# Start the admin-util
+
+* `cd mibi-portal-server`
+* `npm run start:admin-util`
+* Navigate to: `localhost:3001/admin`
+* Login:
+  * user name: `mibiUserManager`
+  * password: `localManager`
 
 Happy coding!
-
-
