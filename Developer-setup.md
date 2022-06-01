@@ -11,8 +11,7 @@
 
 # Setup prerequisites and repositories
 
-* See here: https://github.com/SiLeBAT/fg43-softwareDev/wiki/Developer-setup
-* System prerequisites see: https://github.com/SiLeBAT/mibi-portal-resources/wiki/System-prerequisites
+* System prerequisites: https://github.com/SiLeBAT/mibi-portal-resources/wiki/System-prerequisites
 * Clone the develop branch of the client repository  
   `$ git clone -b develop https://github.com/SiLeBAT/mibi-portal-client.git`
 * Clone the develop branch of the server repository  
