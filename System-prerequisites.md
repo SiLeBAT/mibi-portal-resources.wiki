@@ -57,10 +57,12 @@ creates the default /data/db directory:
 ### With default data directory
 
 * `mongod`
+* with authentication: `mongod --auth`
 
 ### With custom data directory
 
 * `mongod --dbpath <path to data directory>`
+* with authentication: `mongod --dbpath <path to data directory> --auth`
 
 ## Robo 3T (GUI for MongoDB)
 
