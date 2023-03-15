@@ -46,3 +46,4 @@
 |Date      |Client   |Server   |Data     |Config   |Pipeline |Comment|
 |----------|---------|---------|---------|---------|---------|-------|
 |12.01.2023|  2.2.1  |**4.1.3**|**2.12.0**|  2.0.1  |  1.0.3  |Hotfix and update ADV catalogs 01-2023|
+|15.03.2023|  2.2.1  |4.1.3|**2.13.0**|  2.0.1  |  1.0.3  |Hotfix add 2 new institutes|
