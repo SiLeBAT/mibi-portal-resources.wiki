@@ -48,3 +48,4 @@
 |12.01.2023|  2.2.1  |**4.1.3**|**2.12.0**|  2.0.1  |  1.0.3  |Hotfix and update ADV catalogs 01-2023|
 |15.03.2023|  2.2.1  |4.1.3|**2.13.0**|  2.0.1  |  1.0.3  |Hotfix add 2 new institutes|
 |19.04.2023|  2.2.1  |**4.1.4**|**2.14.0**|  2.0.1  |  **1.0.4**  |Hotfix ZSP2023 update, removal of mongo-express|
+|16.06.2023|  2.2.1  |**4.1.5**|**2.15.0**|  2.0.1  |  **1.0.4**  |Hotfix ADV catalog update, xlsx lib update|
