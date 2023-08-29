@@ -50,3 +50,4 @@
 |19.04.2023|  2.2.1  |**4.1.4**|**2.14.0**|  2.0.1  |  **1.0.4**  |Hotfix ZSP2023 update, removal of mongo-express|
 |16.06.2023|  2.2.1  |**4.1.5**|**2.15.0**|  2.0.1  |  1.0.4  |Hotfix ADV catalog update, xlsx lib update|
 |05.07.2023|  **2.2.2**  |**4.2.0**|**2.16.0**|  2.0.1  |  1.0.4  |Hotfix new version Einsendebogen v16|
+|14.07.2023|  **2.2.3**  |4.2.0|2.16.0|  2.0.1  |  1.0.4  |Update Angular 14, not yet on prod|
