@@ -43,6 +43,8 @@
 
 # 2023
 
+## ADV MiBi-Portal
+
 |Date      |Client   |Server   |Data     |Config   |Pipeline |Comment|
 |----------|---------|---------|---------|---------|---------|-------|
 |12.01.2023|  2.2.1  |**4.1.3**|**2.12.0**|  2.0.1  |  1.0.3  |Hotfix and update ADV catalogs 01-2023|
@@ -57,3 +59,9 @@
 |18.12.2023|  **2.2.7**  |  4.3.2  |  2.17.1  |  2.0.2  |  1.0.4  |Hotfix Rename MiBi-Portal|
 |21.12.2023|  **2.2.8**  |  4.3.2  |  2.17.1  |  2.0.2  |  1.0.4  |Hotfix Change text on startpage|
 |23.12.2023|  **2.2.9**  |  4.3.2  |  2.17.1  |  2.0.2  |  1.0.4  |Hotfix Exchange FAQ|
+
+## AVV MiBi-Portal
+
+|Date      |Client   |Server   |Data     |Config   |Pipeline |Comment|
+|----------|---------|---------|---------|---------|---------|-------|
+|29.12.2023|  **3.0.0**  |  **5.0.0**  |  **3.0.0**  |  **3.0.2**  |  **2.0.0**  |Release MiBi-Portal AVV|
