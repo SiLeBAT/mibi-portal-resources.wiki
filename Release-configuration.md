@@ -65,3 +65,12 @@
 |Date      |Client   |Server   |Data     |Config   |Pipeline |Comment|
 |----------|---------|---------|---------|---------|---------|-------|
 |29.12.2023|  **3.0.0**  |  **5.0.0**  |  **3.0.0**  |  **3.0.2**  |  **2.0.0**  |Release MiBi-Portal AVV|
+
+
+# 2024
+
+## AVV MiBi-Portal
+
+|Date      |Client   |Server   |Data     |Config   |Pipeline |Comment|
+|----------|---------|---------|---------|---------|---------|-------|
+|03.01.2024|  3.0.0  |**5.0.1**|**3.0.1**|  3.0.2  |  2.0.0  |Bugfix final pipe on AVV code|
