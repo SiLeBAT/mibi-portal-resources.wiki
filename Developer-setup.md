@@ -64,7 +64,7 @@
 * `cd ../mibi-portal-server`
 * Setup configs:
   * `cp -r local-configs/* config`
-  *`cp ../master-data/local-configs/parse* config`
+  * `cp ../master-data/local-configs/parse* config`
   * Adjust configs in `config` folder if necessary
 
 # Start the mibi-portal
