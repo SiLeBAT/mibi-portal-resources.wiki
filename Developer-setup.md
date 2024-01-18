@@ -56,6 +56,7 @@
 * `./stopapp.sh`
 
 ### Copy master-data to server:
+
 * `mkdir ../mibi-portal-server/data`
 * `cp data/file/* ../mibi-portal-server/data`
 
@@ -73,7 +74,16 @@
 
 * `cd mibi-portal-server`
 * `npm ci`
-* `npm run serve`
+* `npm run build`
+* `./startapp.sh`
+
+### Start mibi-portal-server during development
+
+Separate the start of the Parse environment and the start of the mibi-portal-server:
+* In `pm2.config.js` remove the last app with the name `mibi-portal` that starts the mibi-portal-server
+* Start the Parse environment: `./startapp.sh`
+* Start the mibi-portal-server: `npm run serve`
+* Before committing your changes add the `mibi-portal` app again to `pm2.config.js`
 
 ## Start mibi-portal-client
 
