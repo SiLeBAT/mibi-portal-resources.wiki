@@ -44,9 +44,15 @@
   * `node ./lib/main.js`
   * => this is because on Ubuntu `sh` points to the `dash` shell which does not work here
 
-* Copy master-data to server:
-  * `mkdir ../mibi-portal-server/data`
-  * `cp data/file/* ../mibi-portal-server/data`
+### Start parse environment, initialize mibiportal db on mongoDB
+
+* `./startapp.sh`
+* `npm run start:parse`
+* The Parse Dashboard is available at `http://localhost:4040/admin`
+
+### Copy master-data to server:
+* `mkdir ../mibi-portal-server/data`
+* `cp data/file/* ../mibi-portal-server/data`
 
 ## Setup mibi-portal-server
 
