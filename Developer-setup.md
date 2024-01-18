@@ -79,7 +79,7 @@
 
 ### Start mibi-portal-server during development
 
-Separate the start of the Parse environment and the start of the mibi-portal-server:
+It might be useful to separate the start of the Parse environment and the start of the mibi-portal-server:
 * In `pm2.config.js` remove the last app with the name `mibi-portal` that starts the mibi-portal-server
 * Start the Parse environment: `./startapp.sh`
 * Start the mibi-portal-server: `npm run serve`
