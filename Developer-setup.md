@@ -33,7 +33,17 @@
   * Adjust configs in `config` folder if necessary
 * `npm ci`
 * `npm run build`
-* `npm run start`
+
+### Initialize epilab db on mongoDB
+
+* on non-Ubuntu system run:
+  * `npm run start`
+* on Ubuntu run:
+  * `bash ./lib/scripts/init-users.sh`
+  * `bash ./lib/scripts/update-users.sh`
+  * `node ./lib/main.js`
+  * => this is because on Ubuntu `sh` points to the `dash` shell which does not work here
+
 * Copy master-data to server:
   * `mkdir ../mibi-portal-server/data`
   * `cp data/file/* ../mibi-portal-server/data`
