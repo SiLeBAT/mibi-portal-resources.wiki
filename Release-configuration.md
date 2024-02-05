@@ -77,3 +77,4 @@
 |05.01.2024|  **3.0.1**  |**5.0.2**|**3.0.2**|  3.0.2  |  2.0.0  |Exchange Regex for NRLs|
 |10.01.2024|  **3.0.2**  |**5.0.3**|**3.0.3**|  3.0.2  |  2.0.0  |popup text, LIMS excel, lib update|
 |24.01.2024|  3.0.2  |**5.0.4**|3.0.3|  **3.0.3**  |  **2.0.1**  |Parse permissions update|
+|05.02.2024|  **3.0.3**  |**5.0.5**|3.0.3|  3.0.3  |  2.0.1  |nolar-dev/login, remove Parse Dashboard, sneaky registration|
