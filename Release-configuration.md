@@ -69,6 +69,13 @@
 
 # 2024
 
+## ADV MiBi-Portal
+
+|Date      |Client   |Server   |Data     |Config   |Pipeline |Comment|
+|----------|---------|---------|---------|---------|---------|-------|
+|13.03.2024|  2.2.9  |  **4.3.3**  |  2.17.1  |  2.0.2  |  1.0.4  |Dependency update, deployed on qa|
+
+
 ## AVV MiBi-Portal
 
 |Date      |Client   |Server   |Data     |Config   |Pipeline |Comment|
