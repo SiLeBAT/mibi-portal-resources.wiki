@@ -78,10 +78,11 @@
 
 ## AVV MiBi-Portal
 
-|Date      |Client   |Server   |Data     |Config   |Pipeline |Comment|
-|----------|---------|---------|---------|---------|---------|-------|
-|03.01.2024|  3.0.0  |**5.0.1**|**3.0.1**|  3.0.2  |  2.0.0  |Bugfix final pipe on AVV code|
-|05.01.2024|  **3.0.1**  |**5.0.2**|**3.0.2**|  3.0.2  |  2.0.0  |Exchange Regex for NRLs|
-|10.01.2024|  **3.0.2**  |**5.0.3**|**3.0.3**|  3.0.2  |  2.0.0  |popup text, LIMS excel, lib update|
-|24.01.2024|  3.0.2  |**5.0.4**|3.0.3|  **3.0.3**  |  **2.0.1**  |Parse permissions update|
-|05.02.2024|  **3.0.3**  |**5.0.5**|3.0.3|  3.0.3  |  2.0.1  |nolar-dev/login, remove Parse Dashboard, sneaky registration|
+|Date      |Client   |Server   |Cloud    |Data     |Config   |Pipeline |Comment|
+|----------|---------|---------|---------|---------|---------|---------|-------|
+|03.01.2024|  3.0.0  |**5.0.1**||**3.0.1**|  3.0.2  |  2.0.0  |Bugfix final pipe on AVV code|
+|05.01.2024|  **3.0.1**  |**5.0.2**||**3.0.2**|  3.0.2  |  2.0.0  |Exchange Regex for NRLs|
+|10.01.2024|  **3.0.2**  |**5.0.3**||**3.0.3**|  3.0.2  |  2.0.0  |popup text, LIMS excel, lib update|
+|24.01.2024|  3.0.2  |**5.0.4**||3.0.3|  **3.0.3**  |  **2.0.1**  |Parse permissions update|
+|05.02.2024|  **3.0.3**  |**5.0.5**||3.0.3|  3.0.3  |  2.0.1  |nolar-dev/login, remove Parse Dashboard, sneaky registration|
+|08.04.2024|  3.0.3  |**5.0.6**|develop|3.0.3|  3.0.3  |develop|color LIMS Excel cell|
